@@ -1,0 +1,9 @@
+event_date,source,title,view_count,baseline_drift,CAR_d-1,CAR_d0,CAR_d1,CAR_d2,CAR_d3,CAR_d4,CAR_d5
+2025-09-25,lazarinfo,"Lázárinfó - Bárhol, bárkivel, bármiről - Sopron",43475.0,0.194,0.81,-2.39,-1.58,-1.77,-4.97,-3.16,-5.35
+2025-10-09,kormanyinfo,Kormányinfó (2025. október 9.),2300.0,-0.161,-3.84,1.32,2.48,2.65,0.81,-0.03,-0.87
+2025-11-13,kormanyinfo,Kormányinfó (2025. november 13.),2700.0,-0.097,1.1,-0.81,-1.71,5.39,8.48,6.58,4.68
+2025-12-26,magyar_peter,Egy kávé és egy különleges karácsonyi beszélgetés Szily Nórá,674651.0,0.129,0.87,-3.26,-6.39,-5.52,-7.65,-4.77,-5.9
+2026-02-05,lazarinfo,"Lázárinfó - Bárhol, bárkivel, bármiről - Vác",52649.0,-0.097,-7.9,-6.81,-10.71,-8.61,-3.52,-4.42,0.68
+2026-02-11,lazarinfo,"Lázárinfó - Bárhol, bárkivel, bármiről - Győr",68007.0,0.097,4.9,-2.19,-0.29,-5.39,-3.48,-5.58,-7.68
+2026-03-15,magyar_peter,A valaha volt legnagyobb Nemzeti Menet,828678.0,-0.452,-0.55,2.9,-0.65,0.81,-0.74,3.71,6.16
+2026-04-12,election,Election day,,-0.645,-4.35,-56.01,-56.16,-54.72,-53.77,-53.03,-52.48

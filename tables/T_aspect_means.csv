@@ -1,0 +1,11 @@
+source,aspect,mean_score,median_score,days_with_data
+kormanyinfo,fidesz_orban,-0.349,-0.349,1
+kormanyinfo,tisza_mp,-0.142,-0.335,12
+lazarinfo,fidesz_orban,-0.104,-0.113,37
+lazarinfo,tisza_mp,-0.199,-0.158,37
+magyar_peter,fidesz_orban,-0.269,-0.244,129
+magyar_peter,tisza_mp,0.044,0.048,129
+origo,fidesz_orban,-0.06,-0.014,153
+origo,tisza_mp,-0.179,-0.177,124
+telex,fidesz_orban,-0.157,-0.177,251
+telex,tisza_mp,-0.147,-0.131,226

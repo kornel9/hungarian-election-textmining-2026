@@ -1,0 +1,50 @@
+# Secrets — never commit
+.anthropic_key
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Submission ZIP (rebuilt from source)
+Milestone3_Final.zip
+
+# HuggingFace cache (large; redownloadable)
+.cache/
+hf_cache/
+
+# Raw corpus (large, ship via Drive link)
+data_raw/
+
+# Embedding caches (regenerable from corpus_master)
+data_clean/chunk_embeddings.npy
+
+# Large flat files re-derivable in Phase A
+data_clean/all_speeches_clean.csv
+data_clean/telex_full.csv
+
+# AI tool config / session
+.claude/
+CLAUDE.md
+BUILD_LOG.md

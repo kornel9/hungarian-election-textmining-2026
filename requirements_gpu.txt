@@ -1,0 +1,64 @@
+# requirements_gpu.txt — clean Linux/CUDA install for the v2 robustness pass.
+# Assumes a recent CUDA driver (12.1+) and a fresh venv (NOT Anaconda).
+#
+# Setup:
+#   python -m venv .venv && source .venv/bin/activate     # Linux/Mac
+#   .venv\Scripts\activate                                 # Windows-CUDA
+#   pip install -r requirements_gpu.txt
+#   pip install torch>=2.6 --index-url https://download.pytorch.org/whl/cu121
+#   export MODEL_TIER=gpu_large
+#   make all
+#
+# Note: torch is installed via the wheel index-url separately so this file
+# stays index-agnostic.
+
+# --- Core
+pandas>=2.2
+numpy>=1.26
+scipy>=1.13
+openpyxl>=3.1
+matplotlib>=3.9
+seaborn>=0.13
+
+# --- Stats / classical ML
+statsmodels>=0.14
+scikit-learn>=1.5
+xgboost>=2.1
+shap>=0.46
+
+# --- Bayesian
+pymc>=5.10
+arviz>=0.18
+
+# --- NLP / transformers (clean modern versions; no Windows-CPU workarounds)
+transformers>=4.50
+tokenizers>=0.21
+sentencepiece>=0.2
+sentence-transformers>=3.0
+bertopic>=0.16
+umap-learn>=0.5
+hdbscan>=0.8
+huspacy>=0.5
+accelerate>=0.30
+bitsandbytes>=0.43           # for optional 4-bit Llama-3 / Gemma-2 in B3
+
+# --- Scraping / text extraction (only needed if re-running A.1)
+yt-dlp
+faster-whisper>=1.0
+trafilatura>=1.12
+beautifulsoup4>=4.12
+
+# --- LLM stance verifier (Anthropic API; Sonnet 4.6 recommended for v2)
+anthropic>=0.40
+
+# --- Annotation UI + agreement
+streamlit>=1.30
+krippendorff>=0.6
+
+# --- Paper compile
+python-docx>=1.0
+
+# --- Notebook tooling
+jupyter
+nbconvert
+ipykernel

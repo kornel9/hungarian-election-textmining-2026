@@ -1,0 +1,2 @@
+variables,n_obs,aic_selected_lag,aic,bic,fpe
+"thr_kormanyinfo, sent_telex, sent_origo, spread",263,1,-3.93,-3.65,0.019732

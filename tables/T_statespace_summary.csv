@@ -1,0 +1,5 @@
+param,estimate,interpretation
+sigma_innov,0.09,innovation SD of latent μ random walk
+sigma_market,0.284,observation SD of spread_z given μ
+loglik,-65.7,Kalman filter log-likelihood
+method,Kalman-smoother + OLS,Replaces PyMC NUTS (chains did not mix in original run)

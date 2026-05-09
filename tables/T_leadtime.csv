@@ -1,0 +1,6 @@
+source,baseline_mean,directional_regime,directional_first_date,directional_days_before,level_first_date,level_days_before
+kormanyinfo,0.475,never_crossed,,,,
+lazarinfo,0.463,never_crossed,,,,
+magyar_peter,0.519,crossed,2025-12-06,127.0,2025-10-15,179.0
+origo,0.528,crossed,2025-08-22,233.0,2025-07-30,256.0
+telex,0.594,crossed,2025-08-11,244.0,2025-07-30,256.0

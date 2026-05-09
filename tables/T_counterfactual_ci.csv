@@ -1,0 +1,2 @@
+n_test,brier_market_pt,brier_ens_pt,delta_brier_median,delta_brier_ci_5,delta_brier_ci_95,p_ens_better,weights,intercept
+80,0.1379,0.0,0.1385,0.1278,0.1475,1.0,"{'m': 0.0, 's': 0.0}",0.0

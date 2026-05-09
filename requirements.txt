@@ -1,0 +1,61 @@
+# requirements.txt — pinned to the exact versions that work on this Windows
+# Anaconda Python 3.11 box. If you upgrade torch past 2.2.2, you'll need the
+# VS 2022 C++ Redistributable (see INSTALL.md). The friend's GPU host should
+# use requirements_gpu.txt instead.
+
+# --- Core
+pandas==2.2.3
+numpy==1.26.4
+scipy==1.13.1
+openpyxl==3.1.5
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# --- Stats / classical ML
+statsmodels==0.14.4
+scikit-learn==1.5.2
+xgboost==2.1.3
+shap==0.46.0
+
+# --- Bayesian
+pymc>=5.10
+arviz>=0.18
+
+# --- NLP / transformers (Windows-CPU pins; do NOT bump on this machine)
+torch==2.2.2                      # 2.3+ DLL-segfaults until VC++ redist is installed
+transformers==4.46.3              # 4.57+ blocks torch <2.6 due to CVE-2025-32434
+tokenizers==0.20.3                # transformers 4.46 requires >=0.20,<0.21
+sentencepiece==0.1.99             # 0.2.x segfaults on Load() on this box
+protobuf<5                        # sentencepiece pb2 incompatible with newer protobuf
+sentence-transformers>=3.0
+bertopic>=0.16
+umap-learn>=0.5
+hdbscan>=0.8
+huspacy>=0.5
+accelerate>=0.30
+
+# --- Scraping / text extraction
+yt-dlp
+faster-whisper>=1.0
+trafilatura>=1.12
+beautifulsoup4>=4.12
+
+# --- LLM stance verifier
+anthropic>=0.40
+
+# --- Annotation UI + agreement
+streamlit>=1.30
+krippendorff>=0.6
+
+# --- Paper compile
+python-docx>=1.0
+
+# --- Notebook tooling
+jupyter
+nbconvert
+ipykernel
+
+# Required env vars on this box (set automatically by src/sentiment.py and
+# friends, listed here so it's discoverable):
+#   KMP_DUPLICATE_LIB_OK=TRUE
+#   PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python

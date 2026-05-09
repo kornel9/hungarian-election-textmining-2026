@@ -1,0 +1,1586 @@
+doc_id,top_topic,prob,top_topic_label
+100-eves-terv-a-nyugat-elpusztitasara-50-ev-mar-me,8,1.0,European Union — EP / NATO
+2026-bizonytalan-partnelkuli-szavazok-valasztas-ro,-1,1.0,LABEL_FILLER outlier bucket
+2026-musor-valasztasi-osztogatasok-hatasa-bodi-mat,0,1.0,Russia–Ukraine war and foreign policy
+21-kutatokozpont-egyeni-valasztokerulet-preferenci,0,0.75,Russia–Ukraine war and foreign policy
+25-ev-25-sportsiker-szavazas-harmadik-resz-vb-sike,19,1.0,LABEL_FILLER Krasznahorkai / Nobel literature
+25-ev-25-sportsiker-szavazas-olimpiai-sikerek,19,1.0,LABEL_FILLER Krasznahorkai / Nobel literature
+25-ev-legnagyobb-sportsiker-szavazas-eredmenyhirde,19,0.75,LABEL_FILLER Krasznahorkai / Nobel literature
+26-4-milliardot-ad-a-kormany-a-kiszarado-del-homok,-1,0.5,LABEL_FILLER outlier bucket
+444hu-igy-vagott-vissza-menczer-tamas,0,1.0,Russia–Ukraine war and foreign policy
+56-os-veteranok-tisza-nemzetellenes-idegenek-part,-1,1.0,LABEL_FILLER outlier bucket
+8-viii-kerulet-horvath-alexander-kepviselo-valaszt,3,0.5,Local elections and mayoral races
+800-egyseggel-keszul-a-mentoszolgalat-a-valasztas-,-1,1.0,LABEL_FILLER outlier bucket
+a-bekemeneten-adott-interjut-orban-viktor-anyja-sz,-1,0.6,LABEL_FILLER outlier bucket
+a-birosag-elso-foku-itelete-szerint-a-tisza-partna,2,0.75,Tisza Party machinery (DPK / digital-citizen circles)
+a-birosag-eltiltotta-a-mediaworksot-attol-hogy-pol,-1,0.75,LABEL_FILLER outlier bucket
+a-brusszeli-projekt-lebukott-ilyen-brutalis-megszo,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+a-drone-video-shows-viktor-orbans-fathers-resident,-1,1.0,LABEL_FILLER outlier bucket
+a-feher-haz-megszolalt-j-d-vance-latogatasa-kapcsa,0,1.0,Russia–Ukraine war and foreign policy
+a-fidesz-fovarosi-kepviseloje-odament-egy-kocsijat,-1,0.5,LABEL_FILLER outlier bucket
+a-fidesz-kezdi-jobb-poziciobol-a-kampanyt,0,1.0,Russia–Ukraine war and foreign policy
+a-fideszes-allamtitkar-felmereszkedett-a-netre-de-,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+a-hivatasat-is-eladta-hogy-a-baloldalt-tamogassa-m,0,0.5,Russia–Ukraine war and foreign policy
+a-kormany-az-emberek-jovedelmet-noveli-a-baloldal-,-1,0.6,LABEL_FILLER outlier bucket
+a-kormanymedia-az-economistra-hivatkozva-harsogja-,0,0.5,Russia–Ukraine war and foreign policy
+a-kormanyparti-media-a-valaha-volt-legkisebb-tisza,0,0.5,Russia–Ukraine war and foreign policy
+a-legtobb-ellenzeki-polgarmester-tehetetlen-az-usz,2,0.6666666666666666,Tisza Party machinery (DPK / digital-citizen circles)
+a-magyar-acelipar-megmenteseert-felelos-kormanybiz,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+a-milliardos-a-felesege-meg-a-filmrendezo-haverja-,-1,0.5,LABEL_FILLER outlier bucket
+a-momentum-plakatkampanyba-kezdett,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+a-nagy-duett-vilagsztar-zsuri-rendkivuli-bejelente,-1,1.0,LABEL_FILLER outlier bucket
+a-sunyi-brusszeli-burokrataknak-uzent-a-fideszes-p,-1,1.0,LABEL_FILLER outlier bucket
+a-tisza-part-egyik-onkentese-feljelentest-tett-ban,-1,0.5,LABEL_FILLER outlier bucket
+a-tisza-part-vezere-hallucinal-vagy-csak-hazudik,-1,1.0,LABEL_FILLER outlier bucket
+a-valosnal-hetvenszer-nagyobb-sved-bunugyi-adattal,0,1.0,Russia–Ukraine war and foreign policy
+adatszivargas-tisza-app-ellenorzes-have-i-been-pwn,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+adomentes-csalad-tobb-szazezer-edesanya-januar-szj,-1,0.5,LABEL_FILLER outlier bucket
+after-ev-vegi-kibeszelo-mocskos-fidesz-sabrina-car,-1,1.0,LABEL_FILLER outlier bucket
+air-fryer-valentin-napi-vacsora-otthon,11,1.0,LABEL_FILLER medical product placements
+ajsa-luna-orban-viktor-himnuszenekles-reakcio,-1,0.5,LABEL_FILLER outlier bucket
+akkumulatorgyartas-parlament,16,0.5,Samsung Göd battery plant
+alairasgyujtes-brusszel-haborus-tervei-ellen,-1,1.0,LABEL_FILLER outlier bucket
+albino-szarvas-zalaegerszeg-damszarvas-tehen,11,1.0,LABEL_FILLER medical product placements
+alice-weidel-orban-viktor-latogatas,-1,0.5,LABEL_FILLER outlier bucket
+alkohol-kresz-tervezet-kerekpar-kozlekedes,-1,1.0,LABEL_FILLER outlier bucket
+alkotmanybirosag-alhir-elnoki-rendszer-magyar-pete,-1,1.0,LABEL_FILLER outlier bucket
+alvasi-apnoe-epilepszia-gyogyszer-kezeles,11,1.0,LABEL_FILLER medical product placements
+amerika-ice-kalifornia-kormanyzo-torveny,12,0.6666666666666666,"Police, crime and judiciary"
+amerikai-elnok-uzenete-valasztas2026,0,1.0,Russia–Ukraine war and foreign policy
+amikor-egy-no-egyedul-marad-a-kapcsolatban,-1,1.0,LABEL_FILLER outlier bucket
+amikor-orban-viktor-a-sajatjainak-uzen,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+andrej-babis-megvalik-az-agrofert-holdingtol-hogy-,-1,1.0,LABEL_FILLER outlier bucket
+andrej-babis-orban-viktorrol-2,-1,1.0,LABEL_FILLER outlier bucket
+andrij-parubij-gyilkossag-nyomozas,0,1.0,Russia–Ukraine war and foreign policy
+andrij-szibiha-orban-viktor-beszede-nem-vilagos-ki,-1,1.0,LABEL_FILLER outlier bucket
+anna-bal-jegy-arak-balatonfured,20,0.5,LABEL_FILLER culture / museum / calendar
+anne-applebaum-orban-viktor-valosagon-tuli-kampany,-1,1.0,LABEL_FILLER outlier bucket
+aramszunet-aramimaradas-budapest,-1,1.0,LABEL_FILLER outlier bucket
+aszpirin-gyogyszer-tevhitek,11,1.0,LABEL_FILLER medical product placements
+auto-a-vizben-puspokladany-focsatorna-tesla,-1,1.0,LABEL_FILLER outlier bucket
+az-arulo-magyar-peter-konyv-pilhal-tamas,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+az-emberrablasert-bortonre-itelt-aurelio-magyar-pe,12,0.3333333333333333,"Police, crime and judiciary"
+az-oktober-23-i-bekemenet-mas-lesz-mint-a-tobbi,-1,1.0,LABEL_FILLER outlier bucket
+az-orban-kormany-volt-helyettes-allamtitkara-volt-,-1,1.0,LABEL_FILLER outlier bucket
+az-osztrak-szabadsagpart-a-becsi-parlamentben-tisz,0,0.5,Russia–Ukraine war and foreign policy
+bajban-lesz-a-fidesz,7,0.5,Healthcare system and hospitals
+balaton-alacsony-vizszint-2025,9,0.5,LABEL_FILLER weather (off-topic news)
+balatonfured-csaladi-haz-fidesz-tisza-kampany-szan,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+balazs-andras-mkkp-kecskemeti-laszlo-ironizalas-ka,-1,1.0,LABEL_FILLER outlier bucket
+balesetezett-zalaegerszeg-mellett-az-orban-viktor-,-1,1.0,LABEL_FILLER outlier bucket
+ballagas-mennyi-penzt-adjunk-ajandekozasi-etikett,-1,1.0,LABEL_FILLER outlier bucket
+balliberalis-racsodalkozik-a-valosagra,0,1.0,Russia–Ukraine war and foreign policy
+balmazujvaros-idokozi-onkormanyzati-kepviselo-vala,-1,1.0,LABEL_FILLER outlier bucket
+balmazujvaros-idokozi-valasztas-nagy-zoltan,3,1.0,Local elections and mayoral races
+baloldali-emmanuel-gregoire-parizs-fopolgarmester-,3,0.5,Local elections and mayoral races
+baratsag-vezetek-olaj-orban-viktor-volodimir-zelen,0,0.8333333333333334,Russia–Ukraine war and foreign policy
+bekecsucs-budapest-elokeszuletek-washington-kreml-,0,0.5,Russia–Ukraine war and foreign policy
+bekemenet-elemzes-jobboldal-szantho-miklos,-1,0.75,LABEL_FILLER outlier bucket
+bekemenet-idopontja-megvan,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+bekemenet-toborzas-orban-viktor-elkesett-sms,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+belfold-tranzit-fesztival-orban-balazs-kulpolitika,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+benzin-dizel-gazolaj-kormanyrendelet-vedett-ar-tar,4,0.8,Public spending — Budapest budget
+bige-laszlo-fia-nyilt-level-gulyas-gergely-kormany,-1,1.0,LABEL_FILLER outlier bucket
+bige-laszlo-nitrogenmuvek-peti-gyar-leallas-hatosa,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+bizonytalanok-partnelkuliek-tisza-fidesz-rona-dani,3,0.6666666666666666,Local elections and mayoral races
+blaha-lujza-100-eve-hunyt-el-szineszno,14,0.6666666666666666,LABEL_FILLER entertainment / celebrity
+bod-peter-akos-egyenes-beszed-donald-trump-orban-v,-1,0.6,LABEL_FILLER outlier bucket
+bodocs-tibor-ilyen-konnyu-valasztas-elott-meg-nem-,-1,1.0,LABEL_FILLER outlier bucket
+bohar-daniel-partizan-fidesz-biztos-valasztas,-1,0.5,LABEL_FILLER outlier bucket
+bors-kiadvany-index-tisza-part-ado-mediaworks-magy,-1,0.6,LABEL_FILLER outlier bucket
+bosznia-szerb-elnokvalasztas-eredmeny-reszlegesen-,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+brusszel-elarulta-a-gazdakat-video,-1,0.8,LABEL_FILLER outlier bucket
+brusszel-haborus-tervei-ellen-indult-alairasgyujte,-1,1.0,LABEL_FILLER outlier bucket
+brusszelnek-ujra-elszallt-tervei-vannak-haboruba-v,-1,1.0,LABEL_FILLER outlier bucket
+bryan-adams-koncert-budapest-mvm-dome,14,1.0,LABEL_FILLER entertainment / celebrity
+bubi-kozbringrarendszer-leallas-okok-bkk-fovaros-v,3,0.3333333333333333,Local elections and mayoral races
+budai-gyula-bunelkovetok-tuntetes-szolo-utcai-puzs,-1,0.75,LABEL_FILLER outlier bucket
+budai-lorant-jaszberenyi-polgarmester-orban-parodi,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+budapest-fovaros-koltsegvetes-csodhelyzet-szakszer,4,0.5,Public spending — Budapest budget
+budapest-fovaros-kormany-segelyhitel-karacsony-ger,4,0.6666666666666666,Public spending — Budapest budget
+budapest-muhely-batthyany-lajos-alapitvany-2-5-tam,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+budapest-segelyhitel-kormany-torvenyjavaslat-kolts,4,0.5,Public spending — Budapest budget
+bukott-baloldal-tisza-part-ellenpont-valasztas-202,-1,1.0,LABEL_FILLER outlier bucket
+bundesliga-willi-orban-gulacsi-bayern-munchen,-1,1.0,LABEL_FILLER outlier bucket
+byealex-t-danny-drog-kormanyzat-bunuldozes-politik,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+catherine-connolly-irorszag-elnokvalasztas,-1,1.0,LABEL_FILLER outlier bucket
+catl-debrecen-reakcio-mergezes,-1,1.0,LABEL_FILLER outlier bucket
+charlie-kirk-politikai-gyilkossag-kocsis-mate,-1,1.0,LABEL_FILLER outlier bucket
+citadella-ujranyitas-budapest-2026-galeria,20,0.5,LABEL_FILLER culture / museum / calendar
+civilek-kormany-political-capital-felmeres-megitel,3,0.8333333333333334,Local elections and mayoral races
+colossal-meszaros-csoport-felvasarlas,6,0.75,EU- and state-funded investments
+csalok-auto-oriszentpeter-nyugdijas,-1,1.0,LABEL_FILLER outlier bucket
+csapadekhiany-ho-vizgyujto-terulet-duna-tisza,9,0.8,LABEL_FILLER weather (off-topic news)
+csehorszag-andrej-babis-ano-kormanyalakitasi-megbi,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+csehorszag-parlamenti-valasztas-eredmeny,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+cser-palkovics-andras-beszelgetne-a-tiszas-kepvise,0,0.5,Russia–Ukraine war and foreign policy
+csoki-dunaujvaros-lepcsohaz-felujitas,-1,1.0,LABEL_FILLER outlier bucket
+csozik-laszlo-erd-polgarmester-fideszes-onkormanyz,3,0.75,Local elections and mayoral races
+csuhaj-ildiko-atv-tavozik-kormanyinfo-nepszabadsag,-1,1.0,LABEL_FILLER outlier bucket
+csunyan-besult-az-uj-fideszes-kommunikacios-csodaf,2,0.6666666666666666,Tisza Party machinery (DPK / digital-citizen circles)
+darazs-tavasz-panik-kartevoirto,11,1.0,LABEL_FILLER medical product placements
+de-nash-uj-dal-meg-negy-ev-album-orban-viktor-semj,-1,0.8,LABEL_FILLER outlier bucket
+deak-daniel-magyar-peter-orban-viktor-erosit-stilu,-1,0.5,LABEL_FILLER outlier bucket
+deak-daniel-median-hann-endre-meres-tisza-fidesz-j,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+deak-daniel-orban-viktor-kozepre-magyar-peter-balr,-1,0.5,LABEL_FILLER outlier bucket
+deak-daniel-orban-viktor-magyar-peter-kulonbseg,0,1.0,Russia–Ukraine war and foreign policy
+deak-daniel-tisza-part-fidesz-xxii-szazad-intezet-,-1,1.0,LABEL_FILLER outlier bucket
+debrecen-alternativ-kozossegek-egyesulete-malter-b,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+debrecen-catl-akkugyar-hajdu-bihar-varmegyei-korma,16,1.0,Samsung Göd battery plant
+demjen-ferenc-meglepetest-kapott-a-musical-utan,14,1.0,LABEL_FILLER entertainment / celebrity
+democracy-reporting-international-per-az-x-ellen-m,-1,1.0,LABEL_FILLER outlier bucket
+demokratikus-koalicio-hataron-tuliak-valasztojoga-,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+der-heni-fidesz-kongresszus-himnusz,-1,0.5,LABEL_FILLER outlier bucket
+deutsch-tamas-dramai-fordulat-az-europai-politikab,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+deutsch-tamas-nagyon-kemenyen-kiosztotta-a-tisza-p,-1,1.0,LABEL_FILLER outlier bucket
+devizehiteleseket-kirablo-jelolt-indul-somogy-varm,-1,1.0,LABEL_FILLER outlier bucket
+digitalis-polgati-kor-papp-laszlo-arena-kampany-er,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+dio-fagy-kartevok-hideg-tel-diotermes,-1,1.0,LABEL_FILLER outlier bucket
+direkt-megy-tonkre-a-mobilunk-az-egesz-ki-van-szam,-1,0.5,LABEL_FILLER outlier bucket
+direkt36-reakcio-alkotmanyvedelmi-hivatal-hekkerek,2,0.8333333333333334,Tisza Party machinery (DPK / digital-citizen circles)
+dk-elhatarolodas-fekete-gyor-andras-momentum-fides,2,0.6666666666666666,Tisza Party machinery (DPK / digital-citizen circles)
+dobo-janos-ybl-dijas-epitesz-gyaszhir,14,0.6666666666666666,LABEL_FILLER entertainment / celebrity
+dobrev-magyar-peter-eseteben-hagy-legyek-meg-kicsi,0,0.5,Russia–Ukraine war and foreign policy
+doge-elon-musk-vege-egyesult-allamok-kormanyzat-at,13,0.5,US politics — Trump / Venezuela
+domotor-csaba-magyar-peter-semmitmondas-valasztas,0,0.5,Russia–Ukraine war and foreign policy
+domotor-csaba-von-der-leyen-elleni-bizalmatlansagi,-1,1.0,LABEL_FILLER outlier bucket
+donald-trump-amerikai-elnok-chicago-polgarmester-i,13,1.0,US politics — Trump / Venezuela
+donald-trump-beszed-orban-viktor,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+donald-trump-endorsement-tamogatas-aprilisi-valasz,0,1.0,Russia–Ukraine war and foreign policy
+donald-trump-jeffrey-epstein-e-mailek-kepviselohaz,13,0.8333333333333334,US politics — Trump / Venezuela
+donald-tusk-unios-tagallamok-zseb-turkal-video,0,1.0,Russia–Ukraine war and foreign policy
+dopeman-digitalis-polgari-korok-orban-viktor-magya,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+dopeman-orban-digitalis-polgari-korok-alternativ-k,-1,1.0,LABEL_FILLER outlier bucket
+dopeman-pityinger-laszlo-himnusz-orban-viktor,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+dopeman-pityinger-laszlo-orban-viktor-vers-orban-a,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+dpk-orszagjaras-orban-viktor,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+dramai-valtozas-jon-az-idojarasban-vege-a-telnek,9,1.0,LABEL_FILLER weather (off-topic news)
+drog-orgia-coming-soon-mi-keszul-magyar-peter-koru,2,0.6,Tisza Party machinery (DPK / digital-citizen circles)
+drogbirtoklas-miatt-feljelentest-tettek-magyar-pet,-1,0.5,LABEL_FILLER outlier bucket
+drogos-parti-ez-az-ember-akar-kormanyfo-lenni,-1,0.6,LABEL_FILLER outlier bucket
+eeszt-vizsgalat-kezeles-ugyintezes-valtozas,7,0.5,Healthcare system and hospitals
+egy-korabbi-zajos-valasztasrol-mar-ismeros-lehet-a,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+egy-ujabb-dk-s-jelolt-kerte-hogy-ne-ra-hanem-a-leg,-1,1.0,LABEL_FILLER outlier bucket
+egyesult-allamok-eltunt-ember-jelolt-helyi-valaszt,3,1.0,Local elections and mayoral races
+egyesult-allamok-kormanyzati-leallas-vege-szenatus,13,0.6666666666666666,US politics — Trump / Venezuela
+egyesult-allamok-valasztas-new-york-virginia-new-j,3,0.8333333333333334,Local elections and mayoral races
+egyetem-magyar-vilag-legjobbjai-kozt,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+egyetem-ranglista-sorrend,-1,1.0,LABEL_FILLER outlier bucket
+egyiptom-orban-viktor-utazas-egyiptomi-muzeum,0,0.5,Russia–Ukraine war and foreign policy
+elelmiszerutalvany-nyugdijasok-kormanyrendelet-inf,10,0.6666666666666666,Pensions (13th / 14th month)
+elkepeszto-kulkepviseletek-reszveteli-arany,3,1.0,Local elections and mayoral races
+ellentuntetok-provokacioja-szombathely,-1,1.0,LABEL_FILLER outlier bucket
+elso-szines-film-tortenete-magyar-koztelevizio,-1,0.75,LABEL_FILLER outlier bucket
+emailt-kaptak-a-gondosorasok-a-fideszes-allamtitka,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+energiavalsag-unios-kulonado-energiaceg-extraprofi,4,0.5,Public spending — Budapest budget
+ensz-kozgyules-szavazas-hamasz-izraeli-palesztin-k,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+epacta-husvet-kiszamitasa-computus-okland-kazetta,21,0.6666666666666666,LABEL_FILLER Easter / spring calendar
+epstein-aktak-kepviselohaz-szavazas,13,1.0,US politics — Trump / Venezuela
+erd-fidesz-feloszlatas-aradszki-andras-kardosne-gy,-1,1.0,LABEL_FILLER outlier bucket
+erdelyi-magyarok-adatgyujtes-orban-viktor,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+ereklye-szekesfehervari-egyhazmegyei-muzeum-kialli,20,0.5,LABEL_FILLER culture / museum / calendar
+ertek-es-minoseg-nagydij-nivodij-tv2-hirigazgatosa,-1,0.5,LABEL_FILLER outlier bucket
+erzsebetvaros-onkormanyzat-bulinegyed-nepszavazas,3,1.0,Local elections and mayoral races
+erzsi-neni-elhunyt-az-orszag-egyik-legidosebb-embe,14,1.0,LABEL_FILLER entertainment / celebrity
+eu-europai-bizottsag-kiberbiztonsag-halozat-europa,-1,0.8,LABEL_FILLER outlier bucket
+eu-europai-parlament-befektetesek-vedelempolitika,8,0.5,European Union — EP / NATO
+eu-europai-parlament-benes-dekretumok-magyar-peter,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+eu-europai-parlament-charlie-kirk-mahsza-amini-ham,-1,1.0,LABEL_FILLER outlier bucket
+eu-europai-parlament-cont-europai-bizottsag-varhel,-1,1.0,LABEL_FILLER outlier bucket
+eu-europai-parlament-daphne-caruana-galizia-dij,-1,1.0,LABEL_FILLER outlier bucket
+eu-europai-parlament-domotor-csaba-mff-2028-2034-m,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+eu-europai-parlament-edip-vedelempolitika,8,0.6666666666666666,European Union — EP / NATO
+eu-europai-parlament-erdoirtas-europai-neppart-pat,8,0.3333333333333333,European Union — EP / NATO
+eu-europai-parlament-europai-bizottsag-bizalmatlan,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+eu-europai-parlament-europai-bizottsag-kemkedes-va,-1,0.5,LABEL_FILLER outlier bucket
+eu-europai-parlament-europai-tanacs-vita,0,0.75,Russia–Ukraine war and foreign policy
+eu-europai-parlament-europai-unio-tanacsa-gyogysze,8,0.5,European Union — EP / NATO
+eu-europai-parlament-europai-unio-tanacsa-korrupci,8,1.0,European Union — EP / NATO
+eu-europai-parlament-europai-unio-tanacsa-mercosur,8,0.5,European Union — EP / NATO
+eu-europai-parlament-europai-unio-tanacsa-vam-refo,8,0.5,European Union — EP / NATO
+eu-europai-parlament-feltetelessegi-eljaras-serafi,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+eu-europai-parlament-gyogyszerhiany,8,0.5,European Union — EP / NATO
+eu-europai-parlament-identitas-es-demokracia-patri,-1,1.0,LABEL_FILLER outlier bucket
+eu-europai-parlament-inta-mercosur-biztositek-szav,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+eu-europai-parlament-jatekok-fogyasztovedelem,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+eu-europai-parlament-katargate-mentelmi-jog,-1,1.0,LABEL_FILLER outlier bucket
+eu-europai-parlament-koltsegvetesi-bizottsag-jelen,-1,0.75,LABEL_FILLER outlier bucket
+eu-europai-parlament-kozlekedes-digitalis-forgalmi,8,1.0,European Union — EP / NATO
+eu-europai-parlament-lakhatas-jelentes,8,0.3333333333333333,European Union — EP / NATO
+eu-europai-parlament-lakhatas-szakbizottsag-ajanla,-1,1.0,LABEL_FILLER outlier bucket
+eu-europai-parlament-libe-menekultugyi-csomag-viss,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+eu-europai-parlament-mentelmi-jog-ajanlas-magyar-d,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+eu-europai-parlament-mezogazdasag-vega-hustermekek,-1,1.0,LABEL_FILLER outlier bucket
+eu-europai-parlament-nemi-egyenloseg-nonap-egyenlo,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+eu-europai-parlament-roberta-metsola-vam,8,0.5,European Union — EP / NATO
+eu-europai-parlament-safe-hitel-vita,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+eu-europai-parlament-sandro-gozi-politikai-reklam-,-1,0.6,LABEL_FILLER outlier bucket
+eu-europai-parlament-usa-kereskedelmi-megallapodas,8,1.0,European Union — EP / NATO
+eu-europai-parlament-vita-hetes-cikk-jogallamisag,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+eu-europai-parlament-vizummentesseg-felfuggesztes,-1,1.0,LABEL_FILLER outlier bucket
+eu-europai-tanacs-kovetkeztetesek-vedelempolitika-,-1,1.0,LABEL_FILLER outlier bucket
+eu-europai-tanacs-orban-csucstalalkozo-ukrajna-oro,8,0.6666666666666666,European Union — EP / NATO
+eu-europai-tanacs-orban-exit-doorstep-europai-unio,-1,0.5,LABEL_FILLER outlier bucket
+eu-europai-tanacs-vedelem-biztonsag-orban-erkezes,-1,1.0,LABEL_FILLER outlier bucket
+eu-europai-unio-tanacsa-europai-parlament-mezogazd,-1,1.0,LABEL_FILLER outlier bucket
+eu-n-2-forrasvesztes-2025-400-milliard-orban-boka-,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+eu-safe-hitel-europai-parlament-cont-serafin-europ,-1,1.0,LABEL_FILLER outlier bucket
+euronews-ner-cegek-tozsdei-zuhanasarol-szolo-cikk-,-1,1.0,LABEL_FILLER outlier bucket
+europai-allamok-egyesult-allamok-kulonbseg,-1,1.0,LABEL_FILLER outlier bucket
+europai-neppart-magyar-peter-buntetes,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+europai-parlament-kiall-legi-utasok-jogaiert,-1,1.0,LABEL_FILLER outlier bucket
+europai-parlament-per-tanacs-haderofejlesztes-hite,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+europai-politikai-kozosseg-orban-exit-doorstep-eu-,-1,0.5,LABEL_FILLER outlier bucket
+europai-unio-india-szabadkereskedelmi-megallapodas,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+european-commission-looking-into-issues-raised-by-,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+ev-idojaras-homerseklet-csapadek-hohullam,9,1.0,LABEL_FILLER weather (off-topic news)
+evertekelo-fidesz-orban-viktor-menczer-tamas-takac,16,1.0,Samsung Göd battery plant
+evgeny-stanislavov-magyar-peter-valasz,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+exatlon-hungary-verseny-luxusszallas-puritan-bazis,-1,1.0,LABEL_FILLER outlier bucket
+facebook-koltes-tisza-part-fidesz-origo-reklam-ifj,-1,0.5,LABEL_FILLER outlier bucket
+facebook-tisza-fidesz-bekemenet-oktober-23,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+fake-news-killer-szijjarto-orban-viktor-kocsis-mat,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+fank-szavazas,11,1.0,LABEL_FILLER medical product placements
+felelos-allattartas-mikor-kell-elengedni,11,0.6666666666666666,LABEL_FILLER medical product placements
+felfoldi-jozsef-milliardos-tuntetes-parlament-okto,-1,1.0,LABEL_FILLER outlier bucket
+fenyo-miklos-emlekkoncert-gyermkei,14,1.0,LABEL_FILLER entertainment / celebrity
+fenyo-miklos-kepeken-zenesz-elete,14,1.0,LABEL_FILLER entertainment / celebrity
+fenyo-miklos-korhazba-kerult,-1,1.0,LABEL_FILLER outlier bucket
+fenyo-miklos-temetes-halal-gyaszszertartas,14,1.0,LABEL_FILLER entertainment / celebrity
+fidesz-1-es-valasztokerulet-jelolt-elo-belvaros-po,-1,0.5,LABEL_FILLER outlier bucket
+fidesz-2026-orszaggyulesi-valasztas-kepviselo-jelo,0,1.0,Russia–Ukraine war and foreign policy
+fidesz-400-ezerrel-tobb-szavazo-mint-tisza,-1,1.0,LABEL_FILLER outlier bucket
+fidesz-47-tisza-40-szazalek,0,0.5,Russia–Ukraine war and foreign policy
+fidesz-aktivista-ralottek-orban-viktor-szentendre,0,0.5,Russia–Ukraine war and foreign policy
+fidesz-budapest-jeloltallitas-orban-viktor,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+fidesz-budapest-jeloltallitas-orban-viktor-szentki,0,0.6,Russia–Ukraine war and foreign policy
+fidesz-erosodes-tisza-magyar-peter-part-felmeres-u,-1,0.5,LABEL_FILLER outlier bucket
+fidesz-fiatalok-fidelitas-kozvelemeny-kutatasok-sz,0,0.5,Russia–Ukraine war and foreign policy
+fidesz-grafikon-32-45-tisza-part,-1,1.0,LABEL_FILLER outlier bucket
+fidesz-gyongyosi-romak-bunugyi-adatok,-1,0.6,LABEL_FILLER outlier bucket
+fidesz-gyozelem-balliberalis-kutatok-hann-endre,-1,1.0,LABEL_FILLER outlier bucket
+fidesz-gyozelem-idokozik,3,1.0,Local elections and mayoral races
+fidesz-haboruellenes-gyuleseket-szervez,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+fidesz-jeloltje-nyert-kunmadaroson,3,1.0,Local elections and mayoral races
+fidesz-kdnp-nezopont-stabil-tobbseg-valasztas-2026,-1,1.0,LABEL_FILLER outlier bucket
+fidesz-kdnp-nott-a-jobboldal-elonye-decemberben,0,0.5,Russia–Ukraine war and foreign policy
+fidesz-kihelyezett-frakcioules-orban-viktor-rogan-,-1,0.5,LABEL_FILLER outlier bucket
+fidesz-kizaras-orsegi-nemzetkozi-oldtimer-egyesule,-1,1.0,LABEL_FILLER outlier bucket
+fidesz-kongresszus-januar-10,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+fidesz-kongresszus-kulfoldi-politikusok,-1,1.0,LABEL_FILLER outlier bucket
+fidesz-kotcse-ader-janos-kover-laszlo-es-deutsch-t,-1,1.0,LABEL_FILLER outlier bucket
+fidesz-kutatas-valasztas-eredmeny,0,0.5,Russia–Ukraine war and foreign policy
+fidesz-magasan-vezet-osz,-1,0.5,LABEL_FILLER outlier bucket
+fidesz-nemzeti-konzultacio-tisza-part-allitolagos-,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+fidesz-nyiregyhazi-szervezet-lemondas-szolitotta-f,-1,1.0,LABEL_FILLER outlier bucket
+fidesz-orszaggyulesi-kepviselojelolt-gyor,-1,1.0,LABEL_FILLER outlier bucket
+fidesz-politikai-hirdetes-facebook-tuzson-bence-po,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+fidesz-tisza-kepviselojeloltek-nok-ferfiak-aranya-,0,1.0,Russia–Ukraine war and foreign policy
+fidesz-tisza-part-politico,0,0.5,Russia–Ukraine war and foreign policy
+fidesz-trump-putyin-talalkozo-reakciok-orban-vikto,0,1.0,Russia–Ukraine war and foreign policy
+fidesz-vezet-valasztasok-elott,0,1.0,Russia–Ukraine war and foreign policy
+fillerekert-felvasarolom-a-fertozo-villaitokat,-1,0.5,LABEL_FILLER outlier bucket
+film-magyar-fimadatbazis-top-10-ertekeles,22,1.0,LABEL_FILLER TV ratings / film reviews
+fizetett-hirdetesben-buzdit-belepesre-a-harcosok-k,-1,1.0,LABEL_FILLER outlier bucket
+fleck-zoltan-koztarsasagi-elnok-elte,2,0.6,Tisza Party machinery (DPK / digital-citizen circles)
+fleck-zoltan-reakcio-gulyas-gergely-kormanyinfo,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+folyami-polgarnaszad-orszagjaras-civil-osszefogas-,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+forgalmi-rend-valtozas-budapest-amerikai-alelnok,15,0.6666666666666666,Transport infrastructure (Lázár portfolio)
+forint-arfolyam-euro-dollar-valasztasok-jegybank-a,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+forsthoffer-agnes-lemondott-a-szallodaszovetsegben,0,0.5,Russia–Ukraine war and foreign policy
+forsthoffer-agnes-tisza-part-alelnok-turisztikai-s,-1,0.5,LABEL_FILLER outlier bucket
+fovarosi-kozgyules-budapest-hohelyzet-katyuk-valas,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+fovarosi-kozgyules-budapest-szavazas-kelenfold-nep,3,0.5,Local elections and mayoral races
+francia-onkormanyzati-valasztasok-reszeredmenyek,3,1.0,Local elections and mayoral races
+franciaorszag-kormanyvalsag-francois-bayrou-emmanu,3,0.6666666666666666,Local elections and mayoral races
+franciaorszag-kormanyvalsag-koltsegvetes,-1,0.5,LABEL_FILLER outlier bucket
+friss-kozvelemenykutatas-magabiztosan-vezet-a-fide,0,1.0,Russia–Ukraine war and foreign policy
+gajdos-laszlo-magyar-peter-politika,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+gajdos-laszlo-nyiregyhaza-allatpark-tisza-kepvisel,-1,1.0,LABEL_FILLER outlier bucket
+gajdos-laszlo-tisza-part-nyiregyhaza-partizan-inte,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+gal-kinga-meg-vitazni-sem-hajlando-az-ep-az-ukran-,8,1.0,European Union — EP / NATO
+gavin-newsom-kalifornia-kormanyzo-donald-trump-tro,13,0.6666666666666666,US politics — Trump / Venezuela
+gazai-beketanacs-orban-viktor-donald-trump,0,1.0,Russia–Ukraine war and foreign policy
+gazdagret-szent-angyalok-plebania-lidl-kiemelt-ber,-1,0.5,LABEL_FILLER outlier bucket
+geert-wilders-patriota-nagygyules-magyarorszag,-1,0.75,LABEL_FILLER outlier bucket
+gennyes-agyhartyagyulladas-fertozes-magyarorszag,11,1.0,LABEL_FILLER medical product placements
+gerendai-karoly-sziget-fesztival-fovarosi-kozgyule,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+gesztesi-panka-a-nagy-duett-elso-show,14,1.0,LABEL_FILLER entertainment / celebrity
+gianni-annoni-lizsicsar-miklos-kovaszos-kenyer-tat,23,1.0,LABEL_FILLER bread / cooking contest
+gianni-es-miki-chilis-vakteszt-brutalis-csipos-szo,23,1.0,LABEL_FILLER bread / cooking contest
+gianni-miki-gasztrosorozat-chiliszosz,23,1.0,LABEL_FILLER bread / cooking contest
+gianni-uj-musor-robban-be-a-gasztrovilagba,23,0.5,LABEL_FILLER bread / cooking contest
+giorgia-meloni-olaszorszag-nepszavazas-igazsagugy-,3,0.5,Local elections and mayoral races
+god-samsung-gyar-riport-onkormanyzat,16,1.0,Samsung Göd battery plant
+godeny-gyorgy-normalis-elet-partja-2026-valasztaso,3,0.5,Local elections and mayoral races
+golkiraly-simon-attila-valik-a-felesegetol,14,0.3333333333333333,LABEL_FILLER entertainment / celebrity
+gondosora-karacsonyi-udvozlet-orban-viktor,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+gruziai-valasztasok-kamu-magyar-valasztasi-megfigy,-1,1.0,LABEL_FILLER outlier bucket
+gulyas-gergely-a-fidesz-valasztasi-eselyeirol,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+gulyas-gergely-elfogadhatatlan-brusszel-felszolita,4,0.5,Public spending — Budapest budget
+gulyas-gergely-igazsag-oraja,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+gulyas-gergely-reakcio-orban-viktor-marhasag-korma,-1,1.0,LABEL_FILLER outlier bucket
+gulyas-gergely-szerint-ez-hazaarulas,-1,0.75,LABEL_FILLER outlier bucket
+gyor-kozgyules-audi-tisza-part-szja-fidesz-kdnp-pi,3,0.6,Local elections and mayoral races
+gyor-kozgyules-feloszlatas-pinter-bence-fidesz-kdn,3,0.6666666666666666,Local elections and mayoral races
+gyor-kozgyules-fidesz-kdnp-fekete-david-pinter-ben,3,0.6,Local elections and mayoral races
+gyor-kozgyules-gyor-szol-lakaskassza-pinter-bence-,3,0.5,Local elections and mayoral races
+gyor-tuntetes-gyor-szol-lakaskassza-pinter-bence-f,3,0.6,Local elections and mayoral races
+gyorffy-balazs-nobantalmazas-gyanusitas-orvosszake,12,1.0,"Police, crime and judiciary"
+gyumolcs-gasztro-egeszseg,11,1.0,LABEL_FILLER medical product placements
+haboru-lesz-europa-mar-keszul-tulelocsomagokat-osz,-1,0.5,LABEL_FILLER outlier bucket
+hadhazy-akos-fidesz-csaladi-adokedvezmeny-mesterse,-1,1.0,LABEL_FILLER outlier bucket
+hamvazoszerda-datuma-es-hagyomanyai,21,0.5,LABEL_FILLER Easter / spring calendar
+hann-endre-god-samsung,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+hann-endre-vallomas-fidesz-tisza-verseny,-1,1.0,LABEL_FILLER outlier bucket
+harcosok-klubja-edzotabor-beszedek-lazar-janos-orb,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+harcosok-klubja-munkat-elvegezzuk-valasztas-megnye,0,1.0,Russia–Ukraine war and foreign policy
+harcosok-oraja-kocsis-mate-nemeth-balazs,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+hasznalt-autok-kijott-friss-lista-legmegbizhatobb-,-1,1.0,LABEL_FILLER outlier bucket
+hatalmas-udvrivalgas-fogadta-orban-viktort-salgota,0,1.0,Russia–Ukraine war and foreign policy
+hatvanpuszta-orban-viktor-orbany-gyozo-dolomit-kft,-1,1.0,LABEL_FILLER outlier bucket
+hegedus-zsolt-egyenes-beszed-tisza-part-egeszsegug,7,0.8,Healthcare system and hospitals
+hegyi-ildiko-volt-gyamugyi-ugyintezo-vas-megye-gye,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+hegyvidek-aron-alul-szerzodesek-partirodak-fidesz-,-1,0.5,LABEL_FILLER outlier bucket
+hiany-inflacio-babis-ano-valasztas-csehorszag-iger,-1,1.0,LABEL_FILLER outlier bucket
+hihetetlen-dolgot-mondott-kocsis-mate-a-gyerekeink,-1,1.0,LABEL_FILLER outlier bucket
+hiller-istvan-nem-lep-vissza-a-valasztastol-aprili,-1,1.0,LABEL_FILLER outlier bucket
+hirtelen-felbukkant-par-ember-hatalmas-ukran-zaszl,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+hirtv-bayer-show-orban-viktor,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+ho-most-dol-el-az-idei-termes,9,0.75,LABEL_FILLER weather (off-topic news)
+ho-szabadsag-tavollet-munkahely-fennakadas,-1,0.5,LABEL_FILLER outlier bucket
+hollandia-parlamenti-valasztasok-kampany-geert-wil,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+hollandia-wilders-jetten-energiafordulat-valasztas,-1,0.5,LABEL_FILLER outlier bucket
+hollik-istvan-kdnp-2006-ota-nem-volt-ilyen-nehez-v,0,0.5,Russia–Ukraine war and foreign policy
+horvath-csenge-elszolas-eljegyzes,-1,0.5,LABEL_FILLER outlier bucket
+horvath-laszlo-kabitoszer-ellenes-kormanybiztos-vo,-1,0.6,LABEL_FILLER outlier bucket
+horvatorszagban-visszaallitottak-kotelezo-sorkaton,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+humanistak-nem-indul-2026-os-valasztas-cseh-katali,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+hun-ren-brusszel-dontesere-var,-1,1.0,LABEL_FILLER outlier bucket
+hungarians-potentially-buying-out-sanctioned-russi,0,1.0,Russia–Ukraine war and foreign policy
+husvet-locsolkodas-lany-holgy,21,1.0,LABEL_FILLER Easter / spring calendar
+idojaras-borult-hidegfrontos-napok,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-csutortokon-ho-zapor-szel,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-elorejelzes-jovohet,9,0.6666666666666666,LABEL_FILLER weather (off-topic news)
+idojaras-elorejelzes-pentek-este-szombat-ejfelig,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-elorejelzes-pentek-szombat-vasarnap,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-elorejelzes-szerdan-nap-felho,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-elorejelzes-visszater-a-tel-onos-eso,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-elvezze-jo-ido-nagy-szel-hozza-valtozast,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-fagy-havazas-hoese,9,0.5,LABEL_FILLER weather (off-topic news)
+idojaras-havazas-onos-eso-4,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-havazas-onos-eso-5,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-havazas-tel-2,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-hideg-fagy-ho,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-hideg-hetfo-reggel,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-kod-fagy-onos-eso-tel-homerseklet,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+idojaras-onos-eso-jegpalya-fagy,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-tavasz-lehules-2,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-tavasz-napsutes-felho,9,0.5,LABEL_FILLER weather (off-topic news)
+idojaras-tavasz-napsutes-lehules-eso,9,1.0,LABEL_FILLER weather (off-topic news)
+idojaras-valtozekony-csapadek-felho-szel,9,1.0,LABEL_FILLER weather (off-topic news)
+idokozi-valasztas-kalazno,3,1.0,Local elections and mayoral races
+idokozi-valasztasok-gyomro-kisberk-szabolcs-mi-haz,3,1.0,Local elections and mayoral races
+igazsag-oraja-pocs-janos,-1,0.75,LABEL_FILLER outlier bucket
+igy-akadalyozhatjuk-meg-hogy-a-magyarok-penze-ukra,4,0.5,Public spending — Budapest budget
+ikarus-autobusz-licit-bkv,-1,1.0,LABEL_FILLER outlier bucket
+india-tomegszerencsetlenseg-kampanygyules-szinesz,14,1.0,LABEL_FILLER entertainment / celebrity
+indul-a-fidesz-es-a-tisza-szorolaphaboruja,4,1.0,Public spending — Budapest budget
+influenza-megbetegedes-magyarorszag-60-ezer-uj-bet,11,1.0,LABEL_FILLER medical product placements
+influenza-novekvo-szamok-intezmenyek-helyzete,11,1.0,LABEL_FILLER medical product placements
+inforadio-foszerkeszto-valtas-modos-marton-alapito,-1,1.0,LABEL_FILLER outlier bucket
+ingyenes-programok-marcius-15-en-rendezvenyek,20,0.5,LABEL_FILLER culture / museum / calendar
+innovacio-az-inflacio-ellenszere-lehet,4,0.75,Public spending — Budapest budget
+irakli-kobahidze-gruzia-helyhatosagi-valasztas-zav,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+ismet-a-magyar-erdekek-ellen-szavaz-a-tisza-part,0,1.0,Russia–Ukraine war and foreign policy
+iszak-eszter-bikinis-kepetol-meg-a-ho-is-megolvad,-1,1.0,LABEL_FILLER outlier bucket
+itt-ott-befagyott-a-tisza,-1,0.5,LABEL_FILLER outlier bucket
+ivanyi-gabor-orban-viktor-fidesz-politico,0,0.5,Russia–Ukraine war and foreign policy
+izgalmas-temakkal-jon-ma-az-igazsag-oraja-kovesse-,-1,0.5,LABEL_FILLER outlier bucket
+izlandi-magyarok-levelszavazas-kulkepviselet-ossze,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+januar-idojaras-csapadek-ho-kozephomerseklet,9,1.0,LABEL_FILLER weather (off-topic news)
+japan-exit-poll-takaicsi-sanae-kormanyzo-foldcsusz,3,1.0,Local elections and mayoral races
+javitointezetek-bvop-szollo-utca-rendorseg-kormany,12,0.5,"Police, crime and judiciary"
+jeno-polgarmestervalasztas-budai-ferenc,3,1.0,Local elections and mayoral races
+jeszenszky-geza-egyenes-beszed-svedorszag-orban-vi,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+jeszenszky-zsolt-legdurvabb-kabitoszer-mergez,-1,1.0,LABEL_FILLER outlier bucket
+jo-hir-a-tisza-part-szamara-soha-ilyen-sokan-nem-a,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+jo-hirt-kapott-szentkiralyi-alexandra-orban-viktor,8,1.0,European Union — EP / NATO
+jozsefvaros-tobbet-erdemel,3,0.5,Local elections and mayoral races
+junghausz-rajmund-semjen-zsolt-gyermekvedelem-eros,-1,1.0,LABEL_FILLER outlier bucket
+kamerun-paul-biya-elnokvalasztas-legidosebb,-1,1.0,LABEL_FILLER outlier bucket
+kampany-part-finanszirozas-magyar-peter-tisza-part,4,0.5,Public spending — Budapest budget
+kapitany-istvan-blackrock-shell-fidesz-multicegek,-1,1.0,LABEL_FILLER outlier bucket
+kapitany-istvan-tisza-part-egyenes-beszed-interju,-1,0.6,LABEL_FILLER outlier bucket
+kapitany-istvan-utan-ujabb-tiszas-politikus-multja,-1,0.5,LABEL_FILLER outlier bucket
+kapu-tibor-dij-media-bal-urhajos,14,0.5,LABEL_FILLER entertainment / celebrity
+karacsony-gergely-atsetalt-a-piroson-szabalyok-bud,-1,1.0,LABEL_FILLER outlier bucket
+karacsony-gergely-budapest-fovaros-onkormanyzat-eg,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+karacsony-gergely-fenyegetozik-tiz-nap-leall-bkv,4,1.0,Public spending — Budapest budget
+karacsony-gergely-koltsegvetes-targyalas-orban-bar,-1,0.5,LABEL_FILLER outlier bucket
+karacsony-gergely-orban-viktor-reakcio,4,1.0,Public spending — Budapest budget
+karacsony-gergely-szerint-a-fideszbol-azt-uzentek-,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+karman-andras-jegybanki-fuggetlenseg,-1,1.0,LABEL_FILLER outlier bucket
+kazincbarcika-onkormanyzati-idokozi-valasztas,3,1.0,Local elections and mayoral races
+kdnp-allamtitkar-varga-bajusz-veronika-mocskos-fid,0,0.5,Russia–Ukraine war and foreign policy
+kecskemet-cseh-tamas-fidesz-kepviselo-szabadsag,0,0.5,Russia–Ukraine war and foreign policy
+kepes-andras-iro-interju-vita-orban-viktor-magyar-,-1,0.75,LABEL_FILLER outlier bucket
+keressuk-orban-viktort-orszagjaras-olvasoi-felhiva,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+keri-laszlo-szerint-a-fideszesek-a-neandervolgyi-e,-1,1.0,LABEL_FILLER outlier bucket
+kert-tulajdonost-szabalyozas,-1,1.0,LABEL_FILLER outlier bucket
+ket-eve-meg-fideszes-kepviselojelolt-volt-jozsefva,-1,0.5,LABEL_FILLER outlier bucket
+kiadta-a-figyelmeztetest-az-operativ-torzs-ez-mind,-1,1.0,LABEL_FILLER outlier bucket
+kiara-lord-nagy-o-stohl-andras-felmeztelen-bikini,-1,1.0,LABEL_FILLER outlier bucket
+kiara-lord-sokkolo-foto-plasztika,-1,1.0,LABEL_FILLER outlier bucket
+kifakadt-szentkiralyi-karacsony-hazudik-es-fenyege,4,1.0,Public spending — Budapest budget
+kincse-csongor-tisza-part-orszagjaras-baja-magyar-,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+kiszelly-zoltan-oktober-23,-1,0.8,LABEL_FILLER outlier bucket
+klima-tisztitasa-hazilag-praktikak,11,1.0,LABEL_FILLER medical product placements
+kocsis-mate-a-fidesz-a-beke-partjan-all,8,1.0,European Union — EP / NATO
+kocsis-mate-alaposan-kiosztotta-a-tiszasokat,-1,1.0,LABEL_FILLER outlier bucket
+kocsis-mate-alhir-fidesz-zebra-digitalis-polgari-k,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+kocsis-mate-az-igazsag-orajaban-kovesse-nalunk-elo,-1,0.6,LABEL_FILLER outlier bucket
+kocsis-mate-bemutatja-a-tisza-nem-letezo-dokumentu,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+kocsis-mate-drogteszt-magyar-peter,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+kocsis-mate-elmondta-hogy-milyen-karacsonyi-ajande,-1,1.0,LABEL_FILLER outlier bucket
+kocsis-mate-elmondta-miert-van-nagy-gyulolet-ruszi,0,1.0,Russia–Ukraine war and foreign policy
+kocsis-mate-fidesz-reakcio-tisza-part-program,-1,1.0,LABEL_FILLER outlier bucket
+kocsis-mate-frakciovezeto-politico-tisza-jeloltall,-1,1.0,LABEL_FILLER outlier bucket
+kocsis-mate-haborus-pszichozis-uralja-europat-fide,-1,1.0,LABEL_FILLER outlier bucket
+kocsis-mate-kemeny-biralata-a-brusszelt,8,1.0,European Union — EP / NATO
+kocsis-mate-kimeletlenul-helyretette-magyar-petert,-1,1.0,LABEL_FILLER outlier bucket
+kocsis-mate-leleplezi-az-ominozus-zsolt-bacsit,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+kocsis-mate-magyar-peter-4,-1,0.5,LABEL_FILLER outlier bucket
+kocsis-mate-magyar-peter-humor,0,1.0,Russia–Ukraine war and foreign policy
+kocsis-mate-magyar-peter-politikai-credo-brusszel,-1,1.0,LABEL_FILLER outlier bucket
+kocsis-mate-magyar-peternek-a-miniszterelnok-az-al,-1,0.8,LABEL_FILLER outlier bucket
+kocsis-mate-meglepte-kubatov-gabort,-1,1.0,LABEL_FILLER outlier bucket
+kocsis-mate-mnb-botrany-alapitvanyok-kampanyforum-,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+kocsis-mate-peti-tudsz-netan-valamit,0,1.0,Russia–Ukraine war and foreign policy
+kocsis-mate-tisza-adatborany,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+kocsis-mate-uzenete-bekemenetre-fel-ott-talalkozun,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+kommunikacio-belso-elmeny-hibrid-munkahely-2026,-1,0.6,LABEL_FILLER outlier bucket
+koncz-zsofia-racsodalkozott-hogy-egy-polobol-tobb-,-1,0.5,LABEL_FILLER outlier bucket
+kongresszus,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+kontrat-karoly-ket-nappal-a-fidesz-jeloltek-bemuta,-1,0.5,LABEL_FILLER outlier bucket
+korhazba-szallitottak-andrej-babis-kampanyrendezve,-1,1.0,LABEL_FILLER outlier bucket
+kormanyhatarozat-ertelmeben-33-milliard-kerul-tisz,-1,1.0,LABEL_FILLER outlier bucket
+kormanyinfo_20250618_AYsQit,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+kormanyinfo_20250716_U3M8bL,-1,1.0,LABEL_FILLER outlier bucket
+kormanyinfo_20250731_Kc9HXC,-1,0.5,LABEL_FILLER outlier bucket
+kormanyinfo_20250825_K2JjU3,-1,0.5,LABEL_FILLER outlier bucket
+kormanyinfo_20250917__X4LfM,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+kormanyinfo_20251009_MJVMIa,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+kormanyinfo_20251113_MjBdtJ,-1,0.5,LABEL_FILLER outlier bucket
+kormanyinfo_20251210_-RatuR,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+kormanyinfo_20251223_SmqtxQ,-1,0.5,LABEL_FILLER outlier bucket
+kormanyinfo_20260115_dlkRXI,-1,0.5,LABEL_FILLER outlier bucket
+kormanyinfo_20260122_P7Pgmz,8,0.3333333333333333,European Union — EP / NATO
+kormanyinfo_20260129_LxDfCD,-1,0.5,LABEL_FILLER outlier bucket
+kormanyinfo_20260212_ZK1Av5,15,0.3333333333333333,Transport infrastructure (Lázár portfolio)
+kormanyinfo_20260219_bCj691,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+kormanyinfo_20260226_oiJVA0,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+kormanyinfo_20260305_aqZ01l,4,0.3333333333333333,Public spending — Budapest budget
+kormanyinfo_20260312_IcSO8Y,-1,0.5,LABEL_FILLER outlier bucket
+kormanyinfo_20260319_-ZeFn2,6,0.3333333333333333,EU- and state-funded investments
+kormanyinfo_20260326_zz2GDo,6,0.5,EU- and state-funded investments
+kormanyinfo_20260402_Kn-BkN,6,0.5,EU- and state-funded investments
+kormanyinfo_20260409_xbOoCX,4,0.3333333333333333,Public spending — Budapest budget
+kormanypartok-elony-tisza-nezopont-felmeres-dk,3,0.5,Local elections and mayoral races
+kormanypartok-megnyertek-osz-tisza-part-nezopont-b,0,1.0,Russia–Ukraine war and foreign policy
+kormanyzati-tajekoztatasi-kozpont-orban-liverpool-,0,1.0,Russia–Ukraine war and foreign policy
+kotcse-2025-polgari-magyarorszagert-alapitvany-fid,-1,1.0,LABEL_FILLER outlier bucket
+kotcsei-piknik-fideszes-holdudvar-polgari-magyaror,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+kovacs-gergely-ketfarku-kutyapart-valasztas-indula,-1,0.5,LABEL_FILLER outlier bucket
+kovacs-gergely-xii-kerulet-polgarmester-onkormanyz,-1,1.0,LABEL_FILLER outlier bucket
+kovaszos-kenyer-gianni-gasztronomia-dontes,23,1.0,LABEL_FILLER bread / cooking contest
+kozmedia-valasztasi-iroda-megalakulas,-1,1.0,LABEL_FILLER outlier bucket
+kozvelemeny-kutatas-amarone-kft-kerdesek-kormany-f,-1,1.0,LABEL_FILLER outlier bucket
+krasznahorkai-laszlo-irodalmi-nobel-dij-gratulacio,19,0.75,LABEL_FILLER Krasznahorkai / Nobel literature
+kresz-jogositvany-oktatasi-valtozasok-tervezet,18,0.5,Education and child welfare
+kubatov-gabor-tiszas-lobbistakrol,-1,1.0,LABEL_FILLER outlier bucket
+kulfoldi-titkosszolgalatokkal-is-osszejatszik-magy,-1,1.0,LABEL_FILLER outlier bucket
+kulkepviseleti-szavazas-munchen-leonardo-hotel-neg,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+kulugy-gyakornok-kirugas-magyar-peter-janoshalma-f,-1,0.4,LABEL_FILLER outlier bucket
+kuria-dontes-orban-viktor-gyor-gyerek-kampany,0,0.5,Russia–Ukraine war and foreign policy
+lanczi-tamas-szuverenitasvedelmi-hivatal-digitalis,-1,1.0,LABEL_FILLER outlier bucket
+lassu-wi-fi-megoldas-otthon,-1,1.0,LABEL_FILLER outlier bucket
+lazar-expressz-balatonboglar-alufolia-sisakos-resz,-1,0.75,LABEL_FILLER outlier bucket
+lazar-janos-a-nyarat-megnyertuk-a-valasztast-pedig,0,1.0,Russia–Ukraine war and foreign policy
+lazar-janos-akik-legutobb-rank-szavaztak-most-tegy,0,1.0,Russia–Ukraine war and foreign policy
+lazar-janos-csepel-lazarinfo-nemeth-szilard-fidesz,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazar-janos-elmondta-miket-garantalnak-a-valasztok,-1,1.0,LABEL_FILLER outlier bucket
+lazar-janos-ez-a-valasztasok-tetje,0,0.5,Russia–Ukraine war and foreign policy
+lazar-janos-fidesz-mi-hazank-egyutt-dolgozas,-1,1.0,LABEL_FILLER outlier bucket
+lazar-janos-gajdos-laszlo-tisza-part-nyiregyhaza-l,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazar-janos-hajduborszormeny-lazarinfo,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazar-janos-hotel-lentulai-interju-valasztas-luxiz,-1,0.4,LABEL_FILLER outlier bucket
+lazar-janos-lazarinfo-szekszard-nemzeti-menet-ukra,0,0.5,Russia–Ukraine war and foreign policy
+lazar-janos-miniszter-fidesz-lazarinfo-online,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+lazar-janos-mor-lazarinfo,-1,1.0,LABEL_FILLER outlier bucket
+lazar-janos-orban-viktor-lazarinfo-expressz-paks,-1,1.0,LABEL_FILLER outlier bucket
+lazar-janos-orbanek-eletviszonyai-luxizas-hatvanpu,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20250619_QwirXa,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+lazarinfo_20250624_yUh7sm,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20250925_JnUnRF,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20251002_pYolQC,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20251007_dhUhs6,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20251014_Mckzo4,1,0.3333333333333333,LABEL_FILLER greetings / openings
+lazarinfo_20251016_Mlqjn6,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+lazarinfo_20251028_ZISpHQ,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20251030_lpOVyk,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20251111_nZpMWg,1,0.1666666666666666,LABEL_FILLER greetings / openings
+lazarinfo_20251113_MGCtnR,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+lazarinfo_20251119_PFhKsq,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20251124_MoUV9u,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+lazarinfo_20251201_Hyr_xU,5,0.3333333333333333,Rally call-to-action (MP campaign)
+lazarinfo_20251203_z5Nxm1,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20251211_LkJnrU,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260115_Ui1uJ9,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260122_ZbtArH,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+lazarinfo_20260126_hWNJuk,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+lazarinfo_20260129_Z4L-UB,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260203_KhfcMF,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20260205_tcBdBO,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+lazarinfo_20260211_PjnCLK,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260212_9Z9elL,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20260220_WXQQWR,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20260223_9R4NEH,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20260225_hLYoUl,1,0.3333333333333333,LABEL_FILLER greetings / openings
+lazarinfo_20260303_i46lM_,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260304_xvsvmv,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260309_IZgCrN,1,0.1666666666666666,LABEL_FILLER greetings / openings
+lazarinfo_20260309_ca_wfy,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+lazarinfo_20260312_-06fwn,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260312_6guc27,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+lazarinfo_20260313_6Ogf19,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260313_uJDEmD,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260317_1-5m7m,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20260317_SzmOtP,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260319_27qPOM,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260319_SiSoJz,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+lazarinfo_20260320_6qkit4,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+lazarinfo_20260320_9eATjE,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260324_MEm2KF,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260324_V4SW06,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260327__0C6VG,1,0.3333333333333333,LABEL_FILLER greetings / openings
+lazarinfo_20260327_eLbpVF,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20260330_FD2KUp,1,0.3333333333333333,LABEL_FILLER greetings / openings
+lazarinfo_20260330_JfGxAY,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lazarinfo_20260402_M77hE0,-1,0.5,LABEL_FILLER outlier bucket
+lazarinfo_20260402_agYDOS,1,0.3333333333333333,LABEL_FILLER greetings / openings
+legjobb-filmek-magyar-nezok-szerint-2025-toplista,22,0.5,LABEL_FILLER TV ratings / film reviews
+lehules-magyarorszag-homerseklet,9,0.5,LABEL_FILLER weather (off-topic news)
+lengyel-kulugyminiszter-szerint-orban-kierdemelte-,0,0.5,Russia–Ukraine war and foreign policy
+lerantjuk-a-leplet-von-der-leyen-mocskos-kis-trukk,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+lerobbant-a-mav-fenyvonata,-1,1.0,LABEL_FILLER outlier bucket
+levegominoseg-magyarorszag-vedekezes-kockazat,11,1.0,LABEL_FILLER medical product placements
+levelszavazat-kampanylevel-orban-viktor,-1,0.5,LABEL_FILLER outlier bucket
+lezarult-trump-utolso-buntetougye-is-nem-vadoljak-,13,0.5,US politics — Trump / Venezuela
+liberalisok-belatjak-hiba-volt-a-hatarkerites-ocsa,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+liget-budapest-projekt-varosliget-nemzetkozi-dij,20,1.0,LABEL_FILLER culture / museum / calendar
+lmp-nem-indul-2026-orszaggyulesi-valasztasok-vissz,3,0.5,Local elections and mayoral races
+lotto-otos-hatos-top10-nyeremenyosszeg,-1,1.0,LABEL_FILLER outlier bucket
+lounge-forsthoffer-rendezveny-szalloda-lemondas,-1,0.5,LABEL_FILLER outlier bucket
+m1-kozmedia-nemzeti-ellenallas-mozgalom-mestersege,-1,1.0,LABEL_FILLER outlier bucket
+macron-sebastien-lecornu-vedelmi-miniszer-kormanyf,-1,1.0,LABEL_FILLER outlier bucket
+madarinfluenza-zsombo-baromfitelep-kacsa-virus,11,1.0,LABEL_FILLER medical product placements
+maga-zoltan-szekesfehervari-koncert-orban-szulei,-1,1.0,LABEL_FILLER outlier bucket
+maganrepulo-budapest-brac-dublin-focimeccs-orban-v,0,1.0,Russia–Ukraine war and foreign policy
+magyar-kormany-delegacio-wizz-air-washington,-1,1.0,LABEL_FILLER outlier bucket
+magyar-kormany-kitiltas-robert-brovdi-magyarorszag,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+magyar-kultura-napja-tudomany-es,20,1.0,LABEL_FILLER culture / museum / calendar
+magyar-nemzet-helyreigazitas-propaganda-kampany-ra,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+magyar-peter-19-eves-srac-orszagjaras-szekesfeherv,-1,0.6,LABEL_FILLER outlier bucket
+magyar-peter-80-nap-alatt-forum-polonkai-zoltan-fo,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-a-ferfiaknak-is-lehetove-tenne-hogy-4,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyar-peter-a-peceli-dulakodasrol-polgarhaborus-a,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-adatszivargas-tisza-app-bejelentes,2,0.75,Tisza Party machinery (DPK / digital-citizen circles)
+magyar-peter-agyondicserte-orban-kormanyt-partizan,0,0.25,Russia–Ukraine war and foreign policy
+magyar-peter-alapjogokert-kozpont,4,0.5,Public spending — Budapest budget
+magyar-peter-arrol-beszelt-szily-noranak-hogy-le-a,0,0.5,Russia–Ukraine war and foreign policy
+magyar-peter-atv-heti-naplo-svaby,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-atv-orszagjaras-orosz-nagykovet-mav-k,-1,0.75,LABEL_FILLER outlier bucket
+magyar-peter-az-mma-szerint-nem-mondhat-beszedet-a,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-baki-kocsis-mate-tisza-part-fidesz-je,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-beismerte-adoemelesre-keszul-a-tisza,0,1.0,Russia–Ukraine war and foreign policy
+magyar-peter-bicske-kampanyindito-1,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyar-peter-botrany-elemzo-legdurvabb,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+magyar-peter-csaszar-attila-forralt-bor,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-domain-fidesz-szlogen-lefoglalas,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-drogbotrany-szemtanu-feher-por-halosz,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+magyar-peter-edeleny-orszagjaras-komjathi-imre-msz,-1,0.75,LABEL_FILLER outlier bucket
+magyar-peter-egy-ferfi-beszamolojat-idezte-aki-azt,7,0.5,Healthcare system and hospitals
+magyar-peter-egy-luzer-egy-narcisztikus-onimado-hu,0,1.0,Russia–Ukraine war and foreign policy
+magyar-peter-egyenes-beszed,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+magyar-peter-egyenes-beszed-atv-kotcse-ado-korhaz,-1,0.75,LABEL_FILLER outlier bucket
+magyar-peter-evertekelo-god-sorkatonasag-gazdasag-,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-ezer-kistelepules-hangosbemondo-lazar,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-feljelentes-lefejezessel-fenyegetozo-,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-film-erdeklodes-mozi-musorvaltozas-ci,22,1.0,LABEL_FILLER TV ratings / film reviews
+magyar-peter-gyor-orszagjaras-kamera-rendorseg,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-hazaarulas-botrany-ukran-szal,0,0.5,Russia–Ukraine war and foreign policy
+magyar-peter-hazibuli-drogbirtoklas-nyomozas-rendo,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-hazugsagai-valasztas-2026-szantho-mik,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-heti-naplo-nato-szerbia-valasztas,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-hivei-nem-gond-hogy-drogos-buli-tisza,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-hvg-interju-orban-viktor-meszaros-lor,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyar-peter-jeloltallitasa-rohadt-ciki,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-jot-nevetett-a-nemet-kancellarral-azo,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-kecskemet-laczko-zsamboki-angela-onko,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-ketarcu-konyhaja-nevvel-keszitettek-m,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-kotcse,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-kozmedia-kozponti-kerdessor-tisza-par,-1,0.75,LABEL_FILLER outlier bucket
+magyar-peter-lehetett-szellemi-atyja-elhiresult-mo,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-liberalis-pofon-economist-felmeres,0,1.0,Russia–Ukraine war and foreign policy
+magyar-peter-magyar-helsinki-bizottsag-ombudsmani-,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-mar-a-muncheni-rendorseg-balhezos-bul,0,1.0,Russia–Ukraine war and foreign policy
+magyar-peter-masologep-uzemmod,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-median-fidesz-erosodes,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyar-peter-mercosur-cseh-tibor-andras-magosz-sol,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyar-peter-muncheni-konferencia-tusk-merz-talalk,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-nyar-menczer-tamas,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-orban-viktor-gyor-ukranok-ukranparti-,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-orban-viktor-orszagjaras,2,0.6666666666666666,Tisza Party machinery (DPK / digital-citizen circles)
+magyar-peter-orban-viktor-tisza-part-fidesz-digita,-1,0.8,LABEL_FILLER outlier bucket
+magyar-peter-orban-viktor-varga-judit-minisztereln,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-orosz-gaz-orban-kegyelmi-botrany-prid,-1,0.6,LABEL_FILLER outlier bucket
+magyar-peter-orosz-nagykovet-level,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+magyar-peter-orszagjaras-gyor-orban-gaspar,4,0.3333333333333333,Public spending — Budapest budget
+magyar-peter-orszagjaras-hajduboszormeny-19-eves-s,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-orszagjaras-jaszbereny-szabo-bence-ha,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyar-peter-orszagjaras-kal-nyekladhaza-tiszavasv,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyar-peter-orszagjaras-kalocsa-tisza-part-jelolt,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyar-peter-orszagjaras-kudarc,0,0.5,Russia–Ukraine war and foreign policy
+magyar-peter-orszagjaras-penzgyujto-akcio-tamogata,4,1.0,Public spending — Budapest budget
+magyar-peter-orszagjaras-sarbogard,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyar-peter-ovszer-olimpia,19,0.5,LABEL_FILLER Krasznahorkai / Nobel literature
+magyar-peter-paks-tisza-part-orszagjaras,0,0.5,Russia–Ukraine war and foreign policy
+magyar-peter-palinkas-szilveszter-j-d-vance,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyar-peter-palinkas-szilveszter-szazados-honveds,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+magyar-peter-pannonhalma-augusztus-20,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-pecs-gyermekvedelem,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyar-peter-pecs-tisza-kampany,-1,0.6,LABEL_FILLER outlier bucket
+magyar-peter-pinter-bence-orban-viktor-gyor-vita,-1,0.75,LABEL_FILLER outlier bucket
+magyar-peter-radnai-mark-tisza-part-esztergom-eros,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyar-peter-reakcio-bekemenet-kossuth-ter-cellain,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyar-peter-reakcio-dpk-gyules,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-reakcio-orban-viktor-nyilvanos-orszag,0,1.0,Russia–Ukraine war and foreign policy
+magyar-peter-reakcio-orosz-hirszerzes-kozlemeny,0,1.0,Russia–Ukraine war and foreign policy
+magyar-peter-reakcio-orosz-ors-rendorseg-pozsony-t,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+magyar-peter-reakcio-varga-judit-szily-nora,0,0.5,Russia–Ukraine war and foreign policy
+magyar-peter-ruszin-szendi-romulusz-fegyver-paks-f,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-sajtotajekoztato-balatonfured-tisza-p,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-sopron-kampany-valasztas-tisza-part,-1,0.6,LABEL_FILLER outlier bucket
+magyar-peter-szeged-tisza-part-kampany-stumpf-pete,-1,0.6,LABEL_FILLER outlier bucket
+magyar-peter-szekesfehervar-tisza-gyules-cser-palk,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-szerelemrol-posztolt-orban-viktor,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-szerint-a-godi-samsung-gyar-dolgozoi-,16,1.0,Samsung Göd battery plant
+magyar-peter-tisza-balatonfured-orszagjaras-ner-ti,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-tisza-fidesz-orban-kozvelemenykutatas,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-tisza-oroshaza-kola-menet-letszam-val,-1,0.75,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-duro-dora-mi-hazank,-1,0.75,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-elnok-atv-egyenes-beszed-i,-1,0.8,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-elnok-reakcio-orban-viktor,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-elnok-uzenet-robert-fico-s,0,1.0,Russia–Ukraine war and foreign policy
+magyar-peter-tisza-part-elnoke-utolso-nagyinterju-,-1,0.8,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-interju-valasz-online-beny,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-kampanynyito-onkentesek-aj,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-kampanyzaro-debrecen,-1,0.75,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-kecskemet-orszagjaras,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-kepviselojeloltek-orszaggy,-1,0.8,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-lazar-janos-dubaj,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-nemzet-hangja-szavazas-app,5,1.0,Rally call-to-action (MP campaign)
+magyar-peter-tisza-part-orszagjaras-algyo-morahalo,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-orszagjaras-felmeres-valas,16,0.5,Samsung Göd battery plant
+magyar-peter-tisza-part-orszagjaras-kecskemet,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-orszagjaras-szolnok-1,-1,0.8,LABEL_FILLER outlier bucket
+magyar-peter-tisza-part-tompa-orszagjaras,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyar-peter-tisza-vissza-fogja-vonni-onazonossagi,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-tuntetes-tisza-gyermekvedelem-kormany,0,0.5,Russia–Ukraine war and foreign policy
+magyar-peter-ugy-beszelt-mint-aki-elhiszi-hogy-o-a,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-ukran-hatar-szabolcs-szatmar-bereg-me,-1,0.8,LABEL_FILLER outlier bucket
+magyar-peter-vagyonado-tisza,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-varga-judit-fidesz-nok-tisza-part,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyar-peter-vas-megye-torony-szentgotthard-lenti-,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peter-verolegenyek,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-vesztesre-all-orban-viktorral-szemben,-1,0.5,LABEL_FILLER outlier bucket
+magyar-peter-video-takacs-peter-menczer-tamas-alap,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyar-peterek-a-jelolteknel-csusznak-el,-1,1.0,LABEL_FILLER outlier bucket
+magyar-peterek-terve-deutsch-tamas,-1,1.0,LABEL_FILLER outlier bucket
+magyar-tarsadalomkutato-tizpontosra-nott-a-fidesz-,0,0.5,Russia–Ukraine war and foreign policy
+magyar-terminator-hihetetlen-szuperrobot-fejleszte,-1,1.0,LABEL_FILLER outlier bucket
+magyar-uzleti-delegacio-orban-viktor-szijjarto-pet,0,1.0,Russia–Ukraine war and foreign policy
+magyarfold-polgarmester-megismetelt-valasztas-csal,3,1.0,Local elections and mayoral races
+magyarorszag-azonnal-belepne-a-haboruba-de-nem-a-f,0,1.0,Russia–Ukraine war and foreign policy
+magyarorszag-leghosszabb-buszutja-volanbusz-1499-j,15,1.0,Transport infrastructure (Lázár portfolio)
+magyarorszag-mesterseges-intelligencia-strategia-k,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarorszagi-romak-orszagos-onkormanyzata-lazar-j,-1,1.0,LABEL_FILLER outlier bucket
+magyarpeter_20250717_6z6r1C,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250717_x_N4RF,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250718_ejgS8F,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20250719_tabap6,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20250720_BkXGwb,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20250721_Fp9dHj,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20250722_Ab7_JG,1,0.1666666666666666,LABEL_FILLER greetings / openings
+magyarpeter_20250722_hHTg4m,5,0.1666666666666666,Rally call-to-action (MP campaign)
+magyarpeter_20250722_jVhFQV,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20250723_gRMBop,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250723_xNUzGh,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250723_xeX-XK,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250724_Muv1zy,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250724_QGDX-T,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20250724_oNCgXN,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250724_t3kxmE,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20250728_Ci0Lu4,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250728_iORFjH,1,0.6666666666666666,LABEL_FILLER greetings / openings
+magyarpeter_20250729_m-UEyZ,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20250730_HAnGKT,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20250730_Q8Dy8p,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20250730_rnVn2U,-1,1.0,LABEL_FILLER outlier bucket
+magyarpeter_20250731_nj6NNm,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250804_S8xvQw,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250804_WDm2UG,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250805_4BUui3,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20250805_FmeIHn,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250805_lD9-TX,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250806_-wSJcQ,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250806_v8KfCK,1,0.5,LABEL_FILLER greetings / openings
+magyarpeter_20250806_w_EpcP,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250807_9sRCN8,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20250807_PEG-xJ,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250807_uGo9DW,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250808_qw7PVD,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250808_voa9ru,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20250809_FkxIZM,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250809_vj1gMe,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250811_nxFyaj,1,0.5,LABEL_FILLER greetings / openings
+magyarpeter_20250811_spfwR4,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20250812_CMFzFa,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250812_iWY8tE,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250813_1kpg0n,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250813_GQviCt,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250813_HJ6xRh,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250819_VCj3iN,-1,1.0,LABEL_FILLER outlier bucket
+magyarpeter_20250819_Ya83j9,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250819_nlMbk4,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250822_9z3qgd,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20250826_4CCkEz,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20250826_EmvvIy,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250827_7g8gdm,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250828_AbpAO9,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20250828_DIIROG,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20250901_Y3rPZA,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250901_lL3SNH,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250902_1Nhwiz,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250902_EGPZ82,-1,1.0,LABEL_FILLER outlier bucket
+magyarpeter_20250903_2_sTwS,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250903_qQoDCk,1,0.5,LABEL_FILLER greetings / openings
+magyarpeter_20250908_82kjcY,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20250910_i4PaCz,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250911_KCcoFs,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250912_7habN4,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250912_bRWF26,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20250913_k2EzPs,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20250915_BBt063,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250917_jIT9ed,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250923_nQfQgb,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20250924__DVWoy,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20250925_GbF69t,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20250926_lloAxe,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20250930_Z8_1cu,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20251010_2Sh8ao,1,0.5,LABEL_FILLER greetings / openings
+magyarpeter_20251013_nAhDTh,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20251014_hqx8un,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20251015_X3n3r0,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20251016_zX9kea,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20251017_2SWNek,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20251020_8YnEkq,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20251020_ZLgWS7,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20251020__CS9P5,1,0.5,LABEL_FILLER greetings / openings
+magyarpeter_20251021_ErvcYp,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20251021_hJQc-2,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20251021_hYDMo7,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20251021_kJsd6q,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20251105_PvsGJc,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20251108__K70q7,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20251113_efkC3Q,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20251115_LDaSD8,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20251115_WRTwei,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20251118_aPyM3o,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20251120_X-gsoM,-1,0.1666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20251122_qTvrnz,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20251125_UuJXLa,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20251126_6vw2ut,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20251127_E363sv,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20251129_syDyVN,5,0.3333333333333333,Rally call-to-action (MP campaign)
+magyarpeter_20251130_zPQuEh,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20251201_k-AuQH,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20251202__nq8Kn,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20251206_c0YZdJ,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20251207_Xfuq40,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20251220_1umf_B,0,0.5,Russia–Ukraine war and foreign policy
+magyarpeter_20251221_i4jiD0,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20251226_agLL6f,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20251231_o7j3ep,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+magyarpeter_20260105_way59i,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260106_GK6XPh,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260106_Kvn9rH,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260110_gS74ET,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260114_leFkMp,-1,1.0,LABEL_FILLER outlier bucket
+magyarpeter_20260114_rh7l7k,-1,0.4,LABEL_FILLER outlier bucket
+magyarpeter_20260117_cHXHJY,-1,1.0,LABEL_FILLER outlier bucket
+magyarpeter_20260119_S7LRtr,-1,0.6,LABEL_FILLER outlier bucket
+magyarpeter_20260120_ULTF4A,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260120_hFoerz,-1,1.0,LABEL_FILLER outlier bucket
+magyarpeter_20260121_kR07Y8,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260124_H7oLDN,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260125_v7ADrx,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260127_des5cf,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260131_m0XWP6,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260201_Pdnw4K,0,0.6,Russia–Ukraine war and foreign policy
+magyarpeter_20260202_Uev-qC,0,0.5,Russia–Ukraine war and foreign policy
+magyarpeter_20260203_EmBmDH,0,0.5,Russia–Ukraine war and foreign policy
+magyarpeter_20260207_fhh1hn,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260211_5QnoVi,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260211_ty5ja1,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260211_wJCEze,16,1.0,Samsung Göd battery plant
+magyarpeter_20260212_lw8iIl,-1,0.6,LABEL_FILLER outlier bucket
+magyarpeter_20260215_7IC-7l,0,0.5,Russia–Ukraine war and foreign policy
+magyarpeter_20260216_xAE_wU,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260216_yjSt4X,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260217_2X0G2g,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260217_BhaPvV,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260218_BtJqDE,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260218_i_3SJI,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260219_-1DRSe,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260219_Qje1jE,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260219_nOVkvv,5,0.3333333333333333,Rally call-to-action (MP campaign)
+magyarpeter_20260221_RvkPiL,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260221_U_XDkY,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260221_uMkgzj,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260221_ythJnt,1,0.5,LABEL_FILLER greetings / openings
+magyarpeter_20260222_G5_Y9Q,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260222_HRV00Y,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260222_OJJYR1,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260222_Wm_6n8,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260222_dvSCVa,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260223_59HOhH,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260223_VCs7bo,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260223_wFuNJ_,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260224_0sV8fI,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260224_Ipz0Fm,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260224_mbW-sk,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20260225_ceF3qG,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260225_gRYhro,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260225_l8Ve9n,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260226_8hh_xE,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260226_GON4oH,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260226_R1p0Z7,16,0.5,Samsung Göd battery plant
+magyarpeter_20260226_VcAuWT,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260227_8W-QA0,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260227_Fb6iNT,16,0.6666666666666666,Samsung Göd battery plant
+magyarpeter_20260227_UbCug-,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260227_W2fdnT,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260228_8pigjy,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260228_F8yhny,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260228_RCX4El,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260228_h1v_md,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260301_kr-5aP,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260302_AaMhwe,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260302_JGLlkQ,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20260302_Z7-lXc,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260302_efaTaX,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260302_fD2uKV,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260302_hdbY67,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260303_-1mJ7v,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260303_6PvUtp,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260303_9Zogvg,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260303_tikMTb,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20260304_IsFEsK,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20260304_K6m4cz,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260304_TKb00Z,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260304_WDz6nN,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260304_bCXHU7,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260304_kM34h_,5,0.5,Rally call-to-action (MP campaign)
+magyarpeter_20260305_3wqfXM,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260305_KvWeFZ,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260305_WBiRF1,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260305_erxo2R,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260305_pO2wFh,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260306_G0F80y,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260306_G2z0S_,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260306_IZ2Kxl,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260306_Qp2TAz,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260307_-QLdsX,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260307_F6jjrJ,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260307_P9IFUz,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260307_PHpM2H,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260309_0553It,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260309_ArgPU1,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260309_a44Si6,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260309_re5xXJ,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260310_JUhzj8,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20260310_QgXTJp,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20260310_eM790e,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260310_qoP1FR,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260311_5wsAvd,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260311_D2spDc,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260311_Ho84Zj,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260311_zLIf9y,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260312_0AyxmQ,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260312__YGae7,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260312_sMYFDC,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260312_xenRB5,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+magyarpeter_20260313_LFkr8G,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260313_im_MKp,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260313_jfOKE8,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260313_okVdLt,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260315_-0NhO7,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260316_115KRf,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260316_KOuVs_,5,0.3333333333333333,Rally call-to-action (MP campaign)
+magyarpeter_20260316_P64CPw,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260317_9d6kvD,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260317_LcyiiY,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260317_PVrTBi,-1,0.8,LABEL_FILLER outlier bucket
+magyarpeter_20260317_V6ChFa,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260317_qBtXA3,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260318_Ggysmh,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20260318_HRgMW7,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260318_knE3Ht,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260318_qwZUB1,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260319_8_LXE2,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20260319__iY-G8,5,0.3333333333333333,Rally call-to-action (MP campaign)
+magyarpeter_20260319_pYeZ89,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260320_CX6Rwe,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260320_MhIjJ8,4,0.3333333333333333,Public spending — Budapest budget
+magyarpeter_20260320_h-kCIm,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260320_qS_nWe,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260321_Zrcdyl,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260321_gUGoiM,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260321_oDVMhE,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260321_qaNkKv,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260321_uRTsjn,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260322_0mgQqW,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260322_3fD-a5,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260322_eyJ0zQ,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260322_wiNqRx,-1,0.1666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260323_0tU8XC,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260323_8UuAPf,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260323_Rt5PVy,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+magyarpeter_20260323_g2Qvcz,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260323_jupaGJ,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20260323_zvJQs7,0,0.5,Russia–Ukraine war and foreign policy
+magyarpeter_20260324_0P1_lL,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260324_AFd8O_,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260324_JHKv6_,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+magyarpeter_20260324_eSFzaS,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260325_3NueiK,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+magyarpeter_20260325_Ig5C3R,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260325_WQt44B,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260325_XS1XAk,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260325_vxA9hY,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260326_AC4l8z,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260326_ACJvTF,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260326_QaFmMq,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260326_flx3qs,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260326_sNMnuP,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260327_5tWHSN,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260327_ORjf6F,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260327_bgQAC8,-1,0.75,LABEL_FILLER outlier bucket
+magyarpeter_20260327_p7TSEn,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260327_xSPhP1,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260328_3Ct2S_,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260328_UMCfZj,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260328_cNw9J8,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260328_iKu8Ht,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260328_me1xXw,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260328_nlrEmB,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260328_vt2cdB,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260329_-VAbRM,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260329_7uKedF,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260329_Ct6gTH,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260329_D8XWVs,-1,0.8,LABEL_FILLER outlier bucket
+magyarpeter_20260329_S0CPby,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260329_xH05fC,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260330_5HLjkV,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260330_W8WRCg,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260330_aczynW,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260330_l6-s6T,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260330_s3lykC,5,0.3333333333333333,Rally call-to-action (MP campaign)
+magyarpeter_20260330_zImHvv,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260331_5FoQDd,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260331_PI0KLo,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260331_Sgc4Nx,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260331_U2soHJ,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260331_aqysQH,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260331_lAYj9y,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260401_1lfcZL,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260401_NS-Ueq,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260401_UDH8A0,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260401_hymnpl,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260401_kF91ab,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260401_uqoeTh,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260402_71MJm8,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+magyarpeter_20260402_JLUTuP,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260402_TfZf1f,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260402_rQGEY-,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260402_tBqqOB,-1,0.6,LABEL_FILLER outlier bucket
+magyarpeter_20260402_ubcxd_,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260403_bKmveH,0,0.5,Russia–Ukraine war and foreign policy
+magyarpeter_20260407_1pqKKJ,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260407_6mATqa,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260407_FPGuxj,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260407_IaADgR,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260407_QS9OI_,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260407_WQ8iOy,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260407_qM8L4Q,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260408_-YX88G,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260408_2LllIR,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+magyarpeter_20260408_J2WCyO,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260408_UM0AtO,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260408_ZhcfqM,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260408_bDfuxi,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260409_OpqkOU,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260409_VS0L6c,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260409_ZDqxmB,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260409_iOI_l7,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260409_p4QIOH,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260410_4Du6ka,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260410_XXDVFE,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260410_bfcUY9,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260410_eF4ryH,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260410_lQBHwr,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260410_meAij2,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260411_2AOAcU,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260411_5wR2hd,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260411_6vPiCU,1,0.3333333333333333,LABEL_FILLER greetings / openings
+magyarpeter_20260411_8XqgQI,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260411_m9twGS,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260412_CJTCi2,-1,0.5,LABEL_FILLER outlier bucket
+magyarpeter_20260412_Yy8YyA,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+magyarpeter_20260412_q-EKoV,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+marcius-15-bekemenet-orban-viktor-tisza-nemzeti-me,0,0.5,Russia–Ukraine war and foreign policy
+mark-rutte-nato-fotitkar-beszed-europai-parlament-,8,1.0,European Union — EP / NATO
+marokko-madagaszkar-nepal-indonezia-one-piece-korm,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+matyas-kiraly-magyar-tortenelem-duna-jege,-1,1.0,LABEL_FILLER outlier bucket
+maximum-45-ezren-voltak-a-tisza-rendezvenyen-ujabb,-1,1.0,LABEL_FILLER outlier bucket
+median-magyarpeter-elonye-eltunt,-1,0.5,LABEL_FILLER outlier bucket
+meg-a-baloldal-szerint-is-a-fidesz-huzta-be-a-nove,-1,1.0,LABEL_FILLER outlier bucket
+meg-a-budapesti-bekecsucstalalkozo-gondolatatol-is,-1,1.0,LABEL_FILLER outlier bucket
+meg-mindig-mindent-beveszunk,18,1.0,Education and child welfare
+megdobbento-fotomontazzsal-jelentkezett-a-fidesz-f,-1,0.5,LABEL_FILLER outlier bucket
+meggyozo-folennyel-nyert-a-fidesz-jozsefvarosban,3,0.5,Local elections and mayoral races
+megjelentek-az-aprilisi-valasztas-reszletei-a-magy,3,1.0,Local elections and mayoral races
+meglepetes-eloadok-marcius-15-nemzeti-unnep-progra,-1,1.0,LABEL_FILLER outlier bucket
+meglepo-helyen-bukkant-fel-honvedelmi-miniszter,-1,1.0,LABEL_FILLER outlier bucket
+megszoritas-tisza-part-domotor-csaba,-1,1.0,LABEL_FILLER outlier bucket
+menczer-hazudtak-vezet-tisza,0,0.5,Russia–Ukraine war and foreign policy
+menczer-tamas-a-brusszeli-elit-haboru-munkacs-oros,0,1.0,Russia–Ukraine war and foreign policy
+menczer-tamas-a-budapesti-ukran-nagykovetnek,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-a-kozos-cel-felulirja-a-partpolitika,0,1.0,Russia–Ukraine war and foreign policy
+menczer-tamas-a-tisza-nem-elovalasztast,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-atv-magyar-peter-interju,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-az-ellenfelenek-azt-uzente-hogy-allj,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-brusszel-tisza-venne-penzt-emberekto,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-dopeman-vallalhatobb-mint-magyar-pet,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-egy-mondattal-kiutotte-magyar-petert,0,1.0,Russia–Ukraine war and foreign policy
+menczer-tamas-ezt-uzeni-a-bizonytalan-szavazoknak,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-hatalmas-gyozelem-nagykoroson,0,1.0,Russia–Ukraine war and foreign policy
+menczer-tamas-hazudott-magyar-peter-bujdoso-andrea,0,1.0,Russia–Ukraine war and foreign policy
+menczer-tamas-iranyba-allitotta-a-riportert-video,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-ket-ut-all-elottunk,10,0.5,Pensions (13th / 14th month)
+menczer-tamas-leleplezett-egy-ujabb-tiszas-hazugsa,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-magyar-peter-ado,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-magyar-peter-meg-dopemanhez-is-keves,0,0.5,Russia–Ukraine war and foreign policy
+menczer-tamas-magyarorszag-beke-brusszel-tisza-hab,8,0.5,European Union — EP / NATO
+menczer-tamas-megnyertuk-nyarat-most-megnyertuk-az,-1,0.5,LABEL_FILLER outlier bucket
+menczer-tamas-mindenhol-nyertunk,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-molnar-aron-es-lengyel-tamas,-1,0.5,LABEL_FILLER outlier bucket
+menczer-tamas-orban-viktor-valasztas-siker,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-orban-viktornak-igaza-lett,0,1.0,Russia–Ukraine war and foreign policy
+menczer-tamas-rtl-riporter-interju-kerdesek-haboru,18,0.5,Education and child welfare
+menczer-tamas-ruszin-szendi-kijelentese,0,0.5,Russia–Ukraine war and foreign policy
+menczer-tamas-szerint-bujdoso-andrea-fel-azert-men,0,1.0,Russia–Ukraine war and foreign policy
+menczer-tamas-tisza-part-nemzeti-konzultacio,4,1.0,Public spending — Budapest budget
+menczer-tamas-tisza-part-nyugdij-szuleink-nagyszul,10,1.0,Pensions (13th / 14th month)
+menczer-tamas-uzent-elo-a-batorsaggal-fideszesek,-1,1.0,LABEL_FILLER outlier bucket
+menczer-tamas-verekedes-ordibalas-szitkozodas-tisz,0,1.0,Russia–Ukraine war and foreign policy
+menczer-tamas-zelenszkij-arany-klozet,0,0.5,Russia–Ukraine war and foreign policy
+menczer-tamas-zeleszkij-baratsag-zsarolas,0,0.5,Russia–Ukraine war and foreign policy
+menczer-valasztas-aprilis,-1,1.0,LABEL_FILLER outlier bucket
+mentelmi-jog-felfuggesztese-momentum-bedo-david-to,-1,1.0,LABEL_FILLER outlier bucket
+mentobaleset-tuzoltok-mentok-mentes-aramtalanitas,-1,1.0,LABEL_FILLER outlier bucket
+mercosur-egyezmeny-fidesz-tisza-vita-europai-parla,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+merges-kigyo-leselkedik-rank-zalaban-nem-art-ovato,11,0.6666666666666666,LABEL_FILLER medical product placements
+mesterseges-intelligencia-joslat-valasztas-super-b,22,0.3333333333333333,LABEL_FILLER TV ratings / film reviews
+meteorit-gyorujbarat-apa-fia-ritka-amerika,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+mezei-zsolt-dk-dunaujvaros-alpolgarmester-letartoz,-1,0.5,LABEL_FILLER outlier bucket
+mi-az-hogy-oreg-menczer-tamas-poenosan-reagalt,0,1.0,Russia–Ukraine war and foreign policy
+mi-hazank-mozgalom-orszaggyulesi-valasztas-2026-je,-1,0.5,LABEL_FILLER outlier bucket
+mihez-kezd-a-fidesz-amikor-kicsavarjak-a-kezebol-a,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+mike-martin-miskolc-fidesz-csobor-katalin-mediawor,0,0.5,Russia–Ukraine war and foreign policy
+mikulas-mosoda-tiszavirag-szaloncukor-grincs,11,1.0,LABEL_FILLER medical product placements
+milliardos-kampanyfegyvert-vettek-ma-el-a-fideszto,-1,0.5,LABEL_FILLER outlier bucket
+milorad-dodik-oktober-nepszavazas-boszniai-szerb-k,3,0.3333333333333333,Local elections and mayoral races
+minden-magyarnak-jar-a-biztonsagos-sajat-otthon,0,0.5,Russia–Ukraine war and foreign policy
+mindig-pentek-podcast,-1,1.0,LABEL_FILLER outlier bucket
+mit-gondolnak-a-noi-politikusok-magyar-peter-etika,-1,0.8,LABEL_FILLER outlier bucket
+mit-lehet-tenni-a-halalos-fenyegetesekkel-szemben-,-1,1.0,LABEL_FILLER outlier bucket
+mkkp-pecs-parlamenti-valasztas-kampany-2026,3,0.5,Local elections and mayoral races
+mlsz-dontes-aprilis-6-husvethetfo-aprilis-12-valas,3,1.0,Local elections and mayoral races
+mocskos-fidesz-fesztival-koncert-fluor-mehringer-m,2,0.6666666666666666,Tisza Party machinery (DPK / digital-citizen circles)
+moldova-valasztas-eu-parti-gyozelem-utan,0,0.5,Russia–Ukraine war and foreign policy
+molnar-aniko-rendhagyo-husvetot-elt-meg,-1,1.0,LABEL_FILLER outlier bucket
+most-mar-gyakorlatilag-hivatalos-kit-indit-a-fides,-1,1.0,LABEL_FILLER outlier bucket
+muosz-allasfoglalas-kocsis-mate-kozbeszed-tisza-uj,2,0.75,Tisza Party machinery (DPK / digital-citizen circles)
+muri-eniko-ha-visszamehetnek,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+mutans-kacsa-szabolcs-tiszaeszlar-bashalm,11,1.0,LABEL_FILLER medical product placements
+mvm-nav-orban-viktor-level-ugyfelkapu-dap-level-po,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+nabu-szap-korrupcioellenes-hivatal-fuggetlenseg-vi,-1,0.5,LABEL_FILLER outlier bucket
+nacsa-lorinc-tisza-politikai-hangulatkeltesben-erd,0,0.6,Russia–Ukraine war and foreign policy
+nagy-adam-jolvanezigy-fokuszcsoport-jolvanezigy-in,-1,1.0,LABEL_FILLER outlier bucket
+nagy-marton-maradok-magyar-peter-lemondas-1,-1,1.0,LABEL_FILLER outlier bucket
+naih-peterfalvi-attila-fidesz-tisza-part-eljaras,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+navracsics-tibor-atv-egyenes-beszed-valasztasi-kam,-1,1.0,LABEL_FILLER outlier bucket
+navracsics-tibor-energiapolitika-2026-valasztas-uk,-1,0.6,LABEL_FILLER outlier bucket
+navracsics-tibor-europai-parlament-unios-penzek,-1,1.0,LABEL_FILLER outlier bucket
+navracsics-tibor-onkormanyzatok-torvenymodositas-m,3,1.0,Local elections and mayoral races
+navracsics-tibor-pinter-bence-fekete-david-fidesz-,-1,0.75,LABEL_FILLER outlier bucket
+navracsics-tibor-szeptembertol-15-szazalek-emelked,-1,1.0,LABEL_FILLER outlier bucket
+nbv-bizottsag-meghallgatas-mi-video,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+negy-telepulesen-tartottak-idokozi-onkormanyzati-v,3,1.0,Local elections and mayoral races
+nem-lesz-nepszavazas-a-december-24-i-munkanaprol,3,0.6666666666666666,Local elections and mayoral races
+nem-letezik-igy-is-elitelte-a-tisza-adot-a-csongra,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+nemeth-balazs-a-tisza-nem-turi-a-haboruellenes-han,0,1.0,Russia–Ukraine war and foreign policy
+nemeth-balazs-szemelyes-adatok-lakohely-tisza-szig,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+nemetorszag-onkormanyzati-valasztas-afd-erosodes,3,1.0,Local elections and mayoral races
+nemetorszag-rajna-videk-pfalz-tartomanyi-valasztas,3,1.0,Local elections and mayoral races
+nemzeti-konzultacio-ado-fidesz-kerdesek,4,0.5,Public spending — Budapest budget
+nemzeti-valasztasi-bizottsag-feljelentes-fb-posz-o,0,0.25,Russia–Ukraine war and foreign policy
+nemzeti-valasztasi-bizottsag-nvb-ules-gyerekek-a-k,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+nemzeti-valasztasi-bizottsag-nvb-ules-gyermekek-ka,2,0.8333333333333334,Tisza Party machinery (DPK / digital-citizen circles)
+nemzeti-valasztasi-bizottsag-ules-nemeth-balazs-ze,2,0.4,Tisza Party machinery (DPK / digital-citizen circles)
+nemzeti-valasztasi-iroda-nepszavazas-loupe-mi-haza,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+nepal-tuntetes-parlament-nagykep-fotok-kepek,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+nepliget-lepukkant-drogosok-prostitualtak,-1,0.5,LABEL_FILLER outlier bucket
+nerdo-animacios-sorozat-kritika-puzser-robert-szel,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+neveloszulo-alapdij-emeles-kormany-dontes,10,0.5,Pensions (13th / 14th month)
+nezopont-minden-magyar-tamogatja-anyak-szja-mentes,10,0.5,Pensions (13th / 14th month)
+nicolas-maduro-venezuela-elnok-12-ev-valsag-konfli,13,1.0,US politics — Trump / Venezuela
+nigel-farage-europai-parlament-brexit-lengyel-vadl,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+nincs-uj-a-nap-alatt-magyar-peter-levelben-fenyege,-1,1.0,LABEL_FILLER outlier bucket
+nobel-bekedij-sajtotajekoztato-venezuelai-ellenzek,13,1.0,US politics — Trump / Venezuela
+nok-ferfiak-40-eves-korkedvezmenyes-nyugdija-magya,10,1.0,Pensions (13th / 14th month)
+nonap-fidesz-kampanyolas-xi-kerulet-laszlo-imre-uj,-1,1.0,LABEL_FILLER outlier bucket
+noveny-feng-shui-otthon-boseg,11,0.5,LABEL_FILLER medical product placements
+nyiregyhaza-dpk-fidesz-orban-viktor-tisza-part-mag,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+nyirfa-csapolas-szezon-termeszetes-elixir,-1,0.5,LABEL_FILLER outlier bucket
+nyugdij-menczer-tamas-baloldal-elvette,10,0.5,Pensions (13th / 14th month)
+obuda-lakopark-dk-ellentetek-megszavazta-onkormany,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+oevk-fidesz-jeloltek-baranya-pecs,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+oktatas-2010-2025-fidesz-kormany-oktataspolitika-k,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+oktober-23-bekemenet-orban-viktor-tisza-magyar-pet,-1,0.8,LABEL_FILLER outlier bucket
+ongyilkos-lett-egy-30-eves-kepviselo-a-finn-parlam,-1,1.0,LABEL_FILLER outlier bucket
+onkormanyzat-navracsics-konzultacio,3,0.5,Local elections and mayoral races
+onkormanyzati-rendszer-konzultacio-navracsics-tibo,3,0.5,Local elections and mayoral races
+onos-eso-del-magyarorszag-kozlekedes-operativ-torz,9,0.6666666666666666,LABEL_FILLER weather (off-topic news)
+onos-eso-kialakulas-veszely-tudnivalok,9,1.0,LABEL_FILLER weather (off-topic news)
+onos-eso-miatt-kamionstop-tobb-autouton,15,0.5,Transport infrastructure (Lázár portfolio)
+onos-eso-voros-riasztas,9,1.0,LABEL_FILLER weather (off-topic news)
+oraatallitas-2026-marcius-mikor-kell-atallitani,21,1.0,LABEL_FILLER Easter / spring calendar
+orban-a-kovetkezo-60-napban-a-kampanyt-harom-ember,-1,0.5,LABEL_FILLER outlier bucket
+orban-anita-tisza-part-kulpolitika-szijjarto-peter,-1,0.75,LABEL_FILLER outlier bucket
+orban-balazs-fidesz-kampanyfonok-valasztas-2026,-1,1.0,LABEL_FILLER outlier bucket
+orban-balazs-kapitany-fele-energiaatallasi-terv-ti,0,0.5,Russia–Ukraine war and foreign policy
+orban-balazs-kunszallas-fidesz-kampany,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+orban-balazs-orban-viktor,0,0.5,Russia–Ukraine war and foreign policy
+orban-balazs-reakcio-charlie-kirk,-1,1.0,LABEL_FILLER outlier bucket
+orban-balazs-szolo-utca-pinter-sandor-kiskoru-aldo,-1,0.5,LABEL_FILLER outlier bucket
+orban-balazs-visszafele-sult-el-zelenszkij,0,1.0,Russia–Ukraine war and foreign policy
+orban-csapatfotot-posztolt-a-horvatorszagi-kirucca,-1,1.0,LABEL_FILLER outlier bucket
+orban-gyozo-dolomit-kft-banya-privatizacio-simicsk,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-i-don-t-think-this-is-about-me-but-about-hun,0,1.0,Russia–Ukraine war and foreign policy
+orban-its-not-even-clear-who-attacked-whom,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-level-europai-bizottsag-ukrajna-beketerv-tus,-1,0.5,LABEL_FILLER outlier bucket
+orban-ultrahang-palinkas-szilveszter-csad,0,0.3333333333333333,Russia–Ukraine war and foreign policy
+orban-viktor-10-legerosebb-uzenete,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-a-valasztas-tetje-4,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-adria-nyaralas-pilatus-magangep-berle,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-aleksandar-vucic-szerb-elnok-koszonet,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-allaskereso-munkanelkuli-szekszard-sz,-1,0.5,LABEL_FILLER outlier bucket
+orban-viktor-amerikai-szankciok-aloli-mentesseg-id,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-az-olajblokadot-at-kell-tornunk-video,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-azerbajdzsan-turk-tanacs,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-azert-tart-kormanyulest-hogy-ne-kellj,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-baloldal-nyar,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-bejelentes-lesz-14-havi-nyugdij,10,1.0,Pensions (13th / 14th month)
+orban-viktor-bejelentes-tisza-part-adatbazis-azonn,-1,0.75,LABEL_FILLER outlier bucket
+orban-viktor-bekescsaba-orszagjaras-tuntetok,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+orban-viktor-beketanacs-washington,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-beszed-patriota-nagygyules,8,0.5,European Union — EP / NATO
+orban-viktor-bill-clinton-koszovo-nato-szarazfoldi,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-bmw-gyar-atado-debrecen,4,0.5,Public spending — Budapest budget
+orban-viktor-bognar-gyorgy-beszelgetes,-1,0.5,LABEL_FILLER outlier bucket
+orban-viktor-brusszel-europa-haboru-dpk,8,0.3333333333333333,European Union — EP / NATO
+orban-viktor-brusszel-nyilatkozat,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-brusszeli-unios-csucs-nemetorszag,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-csanyi-sandor-ir-magyar-focimeccs-dub,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-digitalis-polgari-kor-gyules-papp-las,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-digitalis-polgari-kor-meghivo,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+orban-viktor-digitalis-polgari-kor-miklosa-erika,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+orban-viktor-donald-trump-talalkozo-mandiner-inter,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-eger-orszagjaras-fidesz-valasztas-202,-1,0.5,LABEL_FILLER outlier bucket
+orban-viktor-egymillio-kezfogas,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-elmegy-dopeman-podcastjebe,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-eloben-hetfon,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-elso-nap,-1,0.5,LABEL_FILLER outlier bucket
+orban-viktor-esztergom-beszede-tomeg-miniszterelno,-1,0.5,LABEL_FILLER outlier bucket
+orban-viktor-europa-budapest-patriota-nagygyules,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-europa-kifutott-a-penzebol,4,0.5,Public spending — Budapest budget
+orban-viktor-europa-olajvalsag,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-fiatal,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-fidesz-biztos-valasztas,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-fidesz-busz,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-fidesz-vecses-kampany,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-generaciovaltast-iger-a-fidesz-jelolt,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-gulyas-laszlo-sportriportert-koszonto,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-gumicsizma-mezofalva-vetesi-nap-elo,-1,0.5,LABEL_FILLER outlier bucket
+orban-viktor-gyozelem-politico,-1,0.5,LABEL_FILLER outlier bucket
+orban-viktor-ha-nincs-fidesz-kdnp-akkor-vannak-mig,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-ha-van-olaj-van-penz,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-hajdu-peter-interju-matolcsy-gyorgy,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-harcosok-klubja-zanka-edzotabor,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-haromfontos-kampany-lazar-szijjarto,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-interju-axel-springer-putyin-eu,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-interju-karacsony-haboru-valasztas-ga,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-isztambul-utazas-targyalas-erdogan-to,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-kampanymegbeszeles-harcosok-klubja,-1,0.6,LABEL_FILLER outlier bucket
+orban-viktor-karacsonyi-video-eu-menekultugyi-bunt,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-kecskemet-orszagjaras-ellentuntetok-k,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-kecskemeti-tisza-provokatorok,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-kijelolte-az-utat-kockazat-helyett-bi,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-komolyan-vesszuk-a-fenyegetest,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-koszonjuk-elnok-ur-video,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-kotcse-fotok,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-kotcsei-fenyegetes-pekingi-diszszemle,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-kotcsei-piknik-beszed-ellenzek-partok,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-kozmedia-interju,-1,0.5,LABEL_FILLER outlier bucket
+orban-viktor-latvanyos-kampanyzaro-utan-uzenet,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-lazar-janos-reakcio-marki-zay-peter-b,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-magangep-bif-harsanylejto-kft-ok-avia,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-magangep-ir-magyar-valogatott-dublin-,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-magyar-peter-kotcse-rendezvenyek-vala,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+orban-viktor-magyar-peter-nyiregyhaza-fidesz-tisza,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-magyarorszag-ukrajna,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-mandatumbecsles-index,-1,0.5,LABEL_FILLER outlier bucket
+orban-viktor-mandiner-klubest-mozgositas,10,0.3333333333333333,Pensions (13th / 14th month)
+orban-viktor-mar-50-ezren-vagyunk-a-digitalis-polg,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+orban-viktor-mbh-bank-reklam-facebook-otthon-start,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-megmagyarazta-miert-rajzol-krikszkrak,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-mezoturon-a-valasztasokon-a-kulonbseg,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-milorad-dodik-karmelita-talalkozo-bos,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-milorad-dodik-targyalas,-1,0.5,LABEL_FILLER outlier bucket
+orban-viktor-mindenki-atvesz-magyar-modellt-migrac,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-mindig-nyiss-ajtot-a-postasnak-hatha-,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-miskolc-147-ezer-fo-csorna-9-ezer-fo,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-munkacs-tamadas-reakcio,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+orban-viktor-nyaralas-brac-repulo-munkaut,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+orban-viktor-orszagjaras-szekesfehervaron,-1,0.5,LABEL_FILLER outlier bucket
+orban-viktor-orszagjaras-szentes-valasztas-2026,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-orszagjaras-valasztasi-kampany-ocsa-b,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-patriota-interju-europai-unio-csucs-b,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-pedagogusok-150-ezer-forint-egyszeri-,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-pinter-sandor-korda-gyorgy-font-sando,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-putyin-orosz-befagyasztott-vagyon-bru,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-putyin-ujabb-trump-talalkozo,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-reakcio-venezuela-amerikai-tamadas-do,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-rendkivuli-bejelentes-elo,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-robbanoszer-alekszandar-vucsics-gaz,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-rubint-reka-fitneszedzo-betegseg-daga,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-sajtotajekoztato-mnb-szolo-utca-tibor,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-szegedi-haboruellenes-gyules,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-szirmay-david-interju-valasztas-2026,-1,0.6,LABEL_FILLER outlier bucket
+orban-viktor-szolnok-orszagjaras-tuntetok-kampany-,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-szolo-utca-rtl-kerdes,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-talalkozas-hos-priskin-tamas-video,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-temesvar-roman-nagyvaros,-1,0.75,LABEL_FILLER outlier bucket
+orban-viktor-tiktok-kendrick-lamar-destroy-lonely-,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+orban-viktor-tisza-part-egri-allomas-alhirterjeszt,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-ukrajna-olajblokad,0,1.0,Russia–Ukraine war and foreign policy
+orban-viktor-valasztas-2026-penz-nemzetkozi-nagyto,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-vatikan-interju-budapesti-bekecsucs-o,0,0.75,Russia–Ukraine war and foreign policy
+orban-viktor-vedett-uzemanyagarral,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-video-ukrajna-tisza-part-magyar-peter,-1,0.5,LABEL_FILLER outlier bucket
+orban-viktor-vizsgalobizottsag-czepek-gabor,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktor-wizz-air-bilbao-repulo-levai-aniko,-1,1.0,LABEL_FILLER outlier bucket
+orban-viktor-zelenszkij-magyar-dronok,0,0.5,Russia–Ukraine war and foreign policy
+orban-viktort-europai-politikusok-vele-beszelni-vi,-1,0.5,LABEL_FILLER outlier bucket
+orban-washingtonb-trump-kolcsonkerte-sajtofonok,-1,0.5,LABEL_FILLER outlier bucket
+orban-washingtonba-erkezik,0,0.8,Russia–Ukraine war and foreign policy
+orosz-matrjoska-halozat-dezinformacios-kampany-ukr,-1,1.0,LABEL_FILLER outlier bucket
+oroszlany-spar-bezaras-reakcio-czunyine-bertalan-j,3,0.6666666666666666,Local elections and mayoral races
+orszaggyulesi-valasztas-2026-musor-elemzes-valaszt,-1,0.5,LABEL_FILLER outlier bucket
+orszagjaras-gyor-valasztas-2026-orban-balazs-tomeg,0,1.0,Russia–Ukraine war and foreign policy
+orszagos-biroi-tanacs-elnoke-dr-pecsenye-csaba-rtl,-1,0.8,LABEL_FILLER outlier bucket
+oszter-alexandra-16-eves-fia-sulyos-autobaleset,-1,1.0,LABEL_FILLER outlier bucket
+otoslotto-ingyenes-koncertekkel-jarja-az-orszagot,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+otthon-start-lekvaros-kenyer-budai-villa-magyar-me,-1,1.0,LABEL_FILLER outlier bucket
+palinkas-szilveszter-szalay-bobrovniczky-kristof-c,-1,1.0,LABEL_FILLER outlier bucket
+panik-tisza-magyar-peter-kaosz-balhe,-1,1.0,LABEL_FILLER outlier bucket
+papp-laszlo-sportarena-orban-viktor-alhir-fuggetle,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+parajd-whatsapp-csoport-regisztracio-valasztasok-2,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+parlament-deviza-vitanap-jobbik-z-karpat-daniel,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+parlament-magyar-kereskedelmi-es-iparkamara-mkik-v,-1,1.0,LABEL_FILLER outlier bucket
+parlament-rendkivuli-ulesek-december-17-szolo-utca,-1,1.0,LABEL_FILLER outlier bucket
+partlistak-sorrendje-sorsolas-tisza-fidesz-nemzeti,3,1.0,Local elections and mayoral races
+pecel-orban-viktor-valasztas-kampany-fidesz-bizton,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+peter-magyar-the-tisza-party-is-ready-for-regime-c,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+peter-pellegrini-magyar-peter-szlovakia-felvidek,0,0.75,Russia–Ukraine war and foreign policy
+peterfalvi-attila-adatvedelmi-informacios-hivatal-,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+peterfy-korhaz-atadas-ot-ev-kormany-takacs-peter-k,-1,1.0,LABEL_FILLER outlier bucket
+pizza-vilagbajnoksag-magyar-indulo,23,1.0,LABEL_FILLER bread / cooking contest
+pocs-janos-kampany-fidesz-temeto-halottak-napja-14,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+pocs-janos-tordai-bence-iskolalatogatas-fotok-adat,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+political-capital-valasztas-fidesz-tisza-part-mi-h,-1,0.5,LABEL_FILLER outlier bucket
+politikai-hobbista-j-d-vance-donald-trump,0,1.0,Russia–Ukraine war and foreign policy
+politikai-hobbista-magyar-peter-valasztas-migrans,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+politikai-hobbista-pocs-janos-beszelgetes,-1,1.0,LABEL_FILLER outlier bucket
+politikai-kampany-gyerek,18,0.8333333333333334,Education and child welfare
+politikusok-influenszerek-oltozkodese-divat-szavaz,-1,1.0,LABEL_FILLER outlier bucket
+portugalia-antonio-jose-seguro-portugalia-elnokval,3,1.0,Local elections and mayoral races
+promenad24-hodmezovasarhely-tisza-part-adatszivarg,-1,0.75,LABEL_FILLER outlier bucket
+psota-iren-10-eve-halt-meg-kossuth-dij,14,0.8333333333333334,LABEL_FILLER entertainment / celebrity
+putin-has-no-need-to-fear-icc-arrest-warrant-in-bu,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+putyin-nepszavazas-megszallt-ukrajnai-teruleteken,0,0.5,Russia–Ukraine war and foreign policy
+raba-timea-tobias-jozsef-aktfotok-digitalis-polgar,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+radics-bela-fideszes-kepviselo-szerint-a-szigetet-,3,0.5,Local elections and mayoral races
+radnai-mark-tisza-part-magyar-peter-kepviselojelol,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+radnaimarkhu-erdekes-hangfelvetel-lett-elerheto,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+rakay-philip-orban-viktor,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+rasszista-hisztit-rendezett-a-tiszas-stefano-botto,0,0.5,Russia–Ukraine war and foreign policy
+rekordalacsony-a-tisza-vizallasa-a-balatonon-es-a-,9,1.0,LABEL_FILLER weather (off-topic news)
+rekordmagas-reszveteli-arany-megerkeztek-a-legfris,3,1.0,Local elections and mayoral races
+rendkivuli-kozgyules-karacsony-gergely-tuntetes-bu,4,0.6,Public spending — Budapest budget
+rendkivuli-tanitasi-szunet-iskola-magyarorszag,-1,1.0,LABEL_FILLER outlier bucket
+rendszerbonto-nagykoncert-hetkoznapi-csalodasok-re,14,0.5,LABEL_FILLER entertainment / celebrity
+retro-holmik-kinalat-kereslet-penzszerzes,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+retvari-bence-tisza-part-visszavezetne-vizitdijat,7,1.0,Healthcare system and hospitals
+rezsistop-evi-felmillio-forintos-segitseg-a-csalad,-1,0.75,LABEL_FILLER outlier bucket
+robert-fico-orban-eu-csucstalalkozo-szankcio-orosz,-1,0.5,LABEL_FILLER outlier bucket
+robert-fico-orban-viktor-maria-valeria-hid-atadasa,-1,1.0,LABEL_FILLER outlier bucket
+robert-fico-oroszorszag-szankciok-feloldas-orban-v,-1,0.5,LABEL_FILLER outlier bucket
+rogan-antal-azt-nem-fogadhatjuk-el-hogy-ukrajna-zs,-1,0.5,LABEL_FILLER outlier bucket
+rona-daniel-lazar-janos-ciganyok-megszolalas-kegye,-1,1.0,LABEL_FILLER outlier bucket
+rubint-reka-sulyos-betegseg-sztarok-reakciok,-1,1.0,LABEL_FILLER outlier bucket
+ruszin-szendi-romulusz-fegyvernek-latszo-targgyal-,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+ruszin-szendi-romulusz-reakcio-orban-viktor,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+sajat-gondolat-hijan-a-fideszt-masolja-a-tisza-par,-1,1.0,LABEL_FILLER outlier bucket
+salgotarjan-alpolgarmester-fenyvesi-gabor-kapitany,0,0.5,Russia–Ukraine war and foreign policy
+sara-botond-foispan-fovarosi-kormanyhivatal-tutto-,3,1.0,Local elections and mayoral races
+sara-botond-fovarosi-kormanyhivatal-tutto-kata-bir,3,1.0,Local elections and mayoral races
+sebastien-lecornu-uj-francia-kormany-megalakult-ma,-1,0.5,LABEL_FILLER outlier bucket
+semjen-zsolt-junghausz-rajmund-telefon-gyermekvede,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+semjen-zsolt-patriota-benes-dekretumok-tisza-valas,0,0.75,Russia–Ukraine war and foreign policy
+sertespestis-nograd-varmegye-fertozott-terulet,11,1.0,LABEL_FILLER medical product placements
+shell-and-erste-bank-react-to-orban-calling-them-t,-1,1.0,LABEL_FILLER outlier bucket
+siko-anna-orban-volt-angoltanar-jerevan-nagykovet,-1,1.0,LABEL_FILLER outlier bucket
+simonka-gyorgy-fidesz-oroshaza-hadhazy-akos,-1,0.5,LABEL_FILLER outlier bucket
+siska-finuccsi-telex-after-portrek-interju,-1,0.5,LABEL_FILLER outlier bucket
+skoda-auto-kincs-csalad-szerelem,-1,1.0,LABEL_FILLER outlier bucket
+stohl-andras-nagy-o-kulisszatitkok-haloszobatitkok,14,0.5,LABEL_FILLER entertainment / celebrity
+sulyok-tamas-fiatalok-mocskos-fidesz-fesztival,-1,1.0,LABEL_FILLER outlier bucket
+svab-falvak-nemet-migransok-afd-orban-viktor-orosz,-1,1.0,LABEL_FILLER outlier bucket
+svajc-nepszavazas-10-millio-fo-nepesseg-bevandorla,-1,1.0,LABEL_FILLER outlier bucket
+szabadsag-hid-budapest-ostrom,-1,1.0,LABEL_FILLER outlier bucket
+szabo-andrea-telex-tema-evertekelo-fidesz-tisza-ma,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+szajkarate-orban-viktor-orban-viktor,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+szalay-bobrovniczky-kristof-muholdfelvetel-nem-haz,0,1.0,Russia–Ukraine war and foreign policy
+szantho-miklos-kemeny-uzenetet-kuldott-a-politicon,0,1.0,Russia–Ukraine war and foreign policy
+szantho-miklos-szakmaisag-bolsevista-trukk,-1,1.0,LABEL_FILLER outlier bucket
+szantho-miklos-tisza-part-magyar-peter-valasztas-c,0,0.5,Russia–Ukraine war and foreign policy
+szaszi-istvan-bosch-vigh-laszlo-digitalis-polgari-,-1,1.0,LABEL_FILLER outlier bucket
+szegedi-vadaspark-medvei-tornaznak-video,-1,1.0,LABEL_FILLER outlier bucket
+szekesfehervar-szuleszet-szerelok-korhaz-magyar-pe,7,1.0,Healthcare system and hospitals
+szekszard-vagohid-horvath-istvan-disznok,3,1.0,Local elections and mayoral races
+szelrekord-vasarnap-magyarorszag-balatonoszod,9,1.0,LABEL_FILLER weather (off-topic news)
+szentkiralyi-alexandra-budapest-bekemenet-oktober-,-1,1.0,LABEL_FILLER outlier bucket
+szentkiralyi-alexandra-fergeteges-kampanyzaro-este,-1,1.0,LABEL_FILLER outlier bucket
+szentkiralyi-alexandra-fidesz-140-nap-gyozelem-rej,0,1.0,Russia–Ukraine war and foreign policy
+szentkiralyi-alexandra-haboru-europa-tisza-part,-1,0.8,LABEL_FILLER outlier bucket
+szentkiralyi-alexandra-kapucnis-ismeretlen-video,-1,1.0,LABEL_FILLER outlier bucket
+szentkiralyi-alexandra-konkretumok-tisza-kulon-fog,-1,1.0,LABEL_FILLER outlier bucket
+szentkiralyi-alexandra-kulfoldi-tamogatas-magyar-p,0,0.5,Russia–Ukraine war and foreign policy
+szentkiralyi-alexandra-olyan-dologrol-beszelt-ami-,-1,1.0,LABEL_FILLER outlier bucket
+szentkiralyi-alexandra-orulok-hogy-ilyen-jo-helyre,-1,0.5,LABEL_FILLER outlier bucket
+szentkiralyi-alexandra-szamvetes-politika,-1,1.0,LABEL_FILLER outlier bucket
+szentkiralyi-alexandra-szemelyesen-emlekszem-2006-,-1,1.0,LABEL_FILLER outlier bucket
+szentkiralyi-tisza-sokallja-nyugdijas-evek,10,1.0,Pensions (13th / 14th month)
+szentkiralyi-vezeto-megov-haza-biztonsag-video,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+sziget-fesztival-fellepo-program-vilagsztar-eloado,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+sziget-fesztival-fellepok-program-idopont,14,0.6666666666666666,LABEL_FILLER entertainment / celebrity
+sziget-fesztival-mocskos-fideszezo-kozonseg-rendsz,-1,1.0,LABEL_FILLER outlier bucket
+sziget-foszervezoje-nagybefekteto-tamogato-tulajdo,-1,1.0,LABEL_FILLER outlier bucket
+sziget-zenei-fesztival-vagy-politikai-propaganda,-1,1.0,LABEL_FILLER outlier bucket
+szigetes-pogany-indulo-koncerten-is-ment-a-mocskos,-1,0.5,LABEL_FILLER outlier bucket
+szijjarto-kapitany-orosz-energiafuggoseg-baratsag-,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+szijjarto-peter-harcosok-orajaban-kovesse-nalunk-e,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+szijjarto-peter-mindig-a-magyar-erdekek-alapjan-fi,-1,0.5,LABEL_FILLER outlier bucket
+szijjarto-peter-nekunk-minden-nap-nemet-kellett-mo,-1,0.5,LABEL_FILLER outlier bucket
+szijjarto-peter-szergej-lavrov-donald-trump-orban-,0,1.0,Russia–Ukraine war and foreign policy
+szijjarto-peter-tisza-adat,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+szily-nora-valasza-varga-judit-magyar-peter-interj,-1,1.0,LABEL_FILLER outlier bucket
+szita-karoly-tisza-megszoritas-ado-elhatarolodas-m,3,0.5,Local elections and mayoral races
+szivinfarktust-hideg-idojaras-sziv-egeszseg,9,0.6666666666666666,LABEL_FILLER weather (off-topic news)
+szlovenia-nepszavazas-eutanazia-eredmeny,3,0.5,Local elections and mayoral races
+szobaasszony-vallomas-gyomorforgato-latvany-kuzdel,-1,1.0,LABEL_FILLER outlier bucket
+szocialista-viccek-kommunizmus-nevetes,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+szolnok-polgarmestere-gyorfi-mihaly-partner-lesz-a,-1,1.0,LABEL_FILLER outlier bucket
+szolo-utcai-ugy-arato-parlamenti-kerdes,-1,0.5,LABEL_FILLER outlier bucket
+szolo-utcai-ugy-rendkivuli-ulesnap,-1,1.0,LABEL_FILLER outlier bucket
+szules-szuleszeti-ellatas-halapenz-egeszsegugy-orb,7,1.0,Healthcare system and hospitals
+szunet-tavasz-tanev-diak-tanulo,21,0.5,LABEL_FILLER Easter / spring calendar
+takacs-peter-kulja-andras-lelegeztetogep-tisza-par,12,0.5,"Police, crime and judiciary"
+tallai-andras-tisza-csezy-mezokovesd,-1,0.75,LABEL_FILLER outlier bucket
+tanacs-zoltan-tisza-part-program-kormanyzas-korman,-1,0.8,LABEL_FILLER outlier bucket
+tarr-kabel-es-box-nelkul-tevezhetunk-barhol,-1,1.0,LABEL_FILLER outlier bucket
+tarr-zoltan-tisza-ado-reakcio,-1,0.75,LABEL_FILLER outlier bucket
+tarr-zoltan-tisza-part-soroksar-jeloltallitas,-1,1.0,LABEL_FILLER outlier bucket
+tatarszentgyorgy-szorolap-fidesz-polgarmester-12-e,-1,0.5,LABEL_FILLER outlier bucket
+tavasz-mikor-lesz-medve-joslas-hagyomany,-1,1.0,LABEL_FILLER outlier bucket
+tenyfeltaro-kuldottseget-kuld-a-kormany-ukrajnaba-,-1,0.5,LABEL_FILLER outlier bucket
+tenyleg-a-fidesz-belso-korebol-szivaroghatott-ki-a,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+tenyleg-korlatozza-a-facebook-orban-viktor-posztja,2,0.4,Tisza Party machinery (DPK / digital-citizen circles)
+terkep-valasztas-2026-jeloltallitas-vege,3,0.6666666666666666,Local elections and mayoral races
+termekenyseg-demografia-szuletesek-szama-gyereksza,-1,1.0,LABEL_FILLER outlier bucket
+termekvisszahivas-gluten,-1,1.0,LABEL_FILLER outlier bucket
+terrorcselekmeny-celpont-lehet-baranya-gazvezetek,0,1.0,Russia–Ukraine war and foreign policy
+tikasz-ferenc-elitelt-eroszakos-buncselekmeny-fide,0,0.5,Russia–Ukraine war and foreign policy
+tisza-ado-kilincs-fidesz,-1,1.0,LABEL_FILLER outlier bucket
+tisza-ado-menczer-tamas-fizetes-kereset-csokkenes-,4,0.6666666666666666,Public spending — Budapest budget
+tisza-allitolagos-adoterve-macskaado-egyiptomi-egy,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+tisza-belso-dokkumentum-valasztas,-1,1.0,LABEL_FILLER outlier bucket
+tisza-brusszel-cenzuragepezet,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+tisza-budapest-apadas,-1,0.5,LABEL_FILLER outlier bucket
+tisza-dalarda-pecs-pecsi-kulturalis-kozpont,-1,0.5,LABEL_FILLER outlier bucket
+tisza-fidesz-orban-anita-nato-kulugy-szijjarto-tam,-1,1.0,LABEL_FILLER outlier bucket
+tisza-munkahelyi-fenyegetes,-1,1.0,LABEL_FILLER outlier bucket
+tisza-nemzet-hangja-ot-kerdes-egymilliard-vagyonad,3,1.0,Local elections and mayoral races
+tisza-part-ado-szja-progressziv-adocsokkentes-otku,-1,1.0,LABEL_FILLER outlier bucket
+tisza-part-adotervek-telefonos-kampany,4,0.5,Public spending — Budapest budget
+tisza-part-egeszsegugy-gilly-gyula,7,0.5,Healthcare system and hospitals
+tisza-part-elovalasztas-106-jelolt-nemek-aranya-no,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+tisza-part-gyules-mi-mesterseges-intelligencia-kut,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+tisza-part-itelet-index,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+tisza-part-jelentes-orban-viktor-ukran-aranykonvoj,-1,1.0,LABEL_FILLER outlier bucket
+tisza-part-jelolt-csepel-futas-vonat-gubacsi-hid,-1,1.0,LABEL_FILLER outlier bucket
+tisza-part-kepviselojeloltek-magyar-peter-orszaggy,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+tisza-part-magyar-peter-bicske-jelolt-brusszel-meg,-1,1.0,LABEL_FILLER outlier bucket
+tisza-part-magyar-peter-csokken-figyelem-hakni,-1,1.0,LABEL_FILLER outlier bucket
+tisza-part-magyar-peter-encs-sarospatak-orszagjara,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+tisza-part-program-kulpolitika-visegradi-negyek-eu,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+tisza-part-reakcio-lazar-janos-allitas-varga-judit,-1,1.0,LABEL_FILLER outlier bucket
+tisza-part-reakcioja-a-trump-putyin-talalkozora,0,1.0,Russia–Ukraine war and foreign policy
+tisza-part-rezsicsokkentes-video,-1,0.5,LABEL_FILLER outlier bucket
+tisza-part-sepsiszentgyorgi-veres-tiltakozas,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+tisza-part-szimpatizans-gyor-hir-tv-stab-agresszio,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+tisza-valasztasi-program,-1,0.5,LABEL_FILLER outlier bucket
+tisza-vilag-adatszivargas-naih-jogszerutlen-adatke,2,0.3333333333333333,Tisza Party machinery (DPK / digital-citizen circles)
+tiszabura-idokozi-valasztas-70-jelolt-cikosz-orfme,3,1.0,Local elections and mayoral races
+tiszabura-megismetelt-idokozi-onkormanyzati-valasz,3,1.0,Local elections and mayoral races
+tiszabura-valasztas-csalas,-1,0.5,LABEL_FILLER outlier bucket
+tiszabura-valasztas-harmadszor-csalas-szabalytalan,3,0.6666666666666666,Local elections and mayoral races
+tiszai-holtag-elado-egy-budapesti-lakas-arabol-26-,-1,1.0,LABEL_FILLER outlier bucket
+tiszalok-borton-fogvatartott-orvos-aranyert-debrec,12,1.0,"Police, crime and judiciary"
+tiszas-kepviselojelolt-halalos-gazolas-miatt,12,0.5,"Police, crime and judiciary"
+tiszaszolos-sertestelep-buz-szag-tisza-to-natura-2,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+toborzas-europa-ukranok-budapest-zavargas,0,0.5,Russia–Ukraine war and foreign policy
+tolmacs-tolmacsolas-vlagyimir-putyin-orban-viktor,0,0.8333333333333334,Russia–Ukraine war and foreign policy
+tolnanemedi-idokozi-valasztas-vigh-laszlo-fuggetle,3,1.0,Local elections and mayoral races
+toroczkai-laszlo-evertekelo-programado-beszed-mi-h,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+toroczkai-laszlo-mi-hazank-dosszie-magyar-peter,-1,0.5,LABEL_FILLER outlier bucket
+toroczkai-valasz-magyar-peternek-felmenok-tutsek-g,-1,0.75,LABEL_FILLER outlier bucket
+torok-aramlat-ukranok-felrobbant-magyar-peter,0,1.0,Russia–Ukraine war and foreign policy
+torok-gabor-decemberi-prognozis-a-fidesz-nyer,0,0.5,Russia–Ukraine war and foreign policy
+torok-gabor-elemzes-magyar-peter-orban-viktor-ukra,0,0.75,Russia–Ukraine war and foreign policy
+torok-gabor-lazar-szlovakozasarol-szokatlan-hiba-k,-1,1.0,LABEL_FILLER outlier bucket
+torok-gabor-orban-viktor-orszagjarasa-gyor-kivagat,-1,0.5,LABEL_FILLER outlier bucket
+torok-gabor-szerint-barati-pofont-kapott-a-koztars,-1,1.0,LABEL_FILLER outlier bucket
+torok-gabor-szerint-kockazatos-vallalkozas-hogy-uj,0,0.5,Russia–Ukraine war and foreign policy
+torok-gabor-szintlepes-valasztasi-kampany-orszaggy,2,0.5,Tisza Party machinery (DPK / digital-citizen circles)
+toth-vera-toth-gabi-viszony-politika-kimondatlan-d,-1,1.0,LABEL_FILLER outlier bucket
+tragediak-fiatalon-elhunyt-hiressegek-emlekezete,14,1.0,LABEL_FILLER entertainment / celebrity
+transparency-soma-dij-2025-babel-vilmos-444-hu-szo,-1,1.0,LABEL_FILLER outlier bucket
+tranzit-fesztival-mraz-agoston-samuel-nezopont-zav,3,0.6,Local elections and mayoral races
+trump-ha-szolnek-orban-viktornak-akkor-talan-leall,-1,1.0,LABEL_FILLER outlier bucket
+trump-orban-hulyenek-nezett-amikor-megkerdeztem-ho,0,1.0,Russia–Ukraine war and foreign policy
+trump-pali-fordulat-epstein-aktak-nyilvanossagra-h,13,0.8333333333333334,US politics — Trump / Venezuela
+trump-putyin-talalkozo-budapest-orban,0,1.0,Russia–Ukraine war and foreign policy
+tusvanyos-orban-viktor-interju-mindenkeppen-elfoga,0,0.5,Russia–Ukraine war and foreign policy
+tv2-musorvaltozas-husvet-musorrend-premierek,-1,0.6,LABEL_FILLER outlier bucket
+ugy-elmergesedett-az-idokozi-kampany-jozsefvarosba,-1,1.0,LABEL_FILLER outlier bucket
+ugynokbotrany-baloldali-sajto-tisza-part-besult,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+ujpest-focistadion-mol-onkormanyzat-trippon-norber,3,0.8333333333333334,Local elections and mayoral races
+ukrajna-nato-menczer-tamas-uniotrump-zelenszkij,-1,1.0,LABEL_FILLER outlier bucket
+ukrajna-szokjon-le-halallista-keszites-ez-nem-szok,-1,1.0,LABEL_FILLER outlier bucket
+ukrajna-unios-vedelmi-alapok-tisza-part-megszavazt,8,1.0,European Union — EP / NATO
+ukrajna-zelenszkij-elnok-valasztas-haboru,0,1.0,Russia–Ukraine war and foreign policy
+ukrajna-zelenszkij-elnokvalasztas-2-3-honapon-belu,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+ulf-kristersson-sved-miniszterelnok-orban-viktor-n,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+uzenet-az-ukran-nagykovetnek-nem-turjuk-csendben-e,-1,1.0,LABEL_FILLER outlier bucket
+vaddiszno-problema-pecs-belterulet,11,0.6666666666666666,LABEL_FILLER medical product placements
+vadkar-devavanya-20-eve-nem-latott-jelenseg,11,0.6666666666666666,LABEL_FILLER medical product placements
+vajda-zoltan-tisza-szlogen-kuria,-1,1.0,LABEL_FILLER outlier bucket
+vajda-zoltan-valasztasi-bizottsag-plakat-magyar-pe,-1,1.0,LABEL_FILLER outlier bucket
+valasztas-2026-czene-attila-uzenet-orban-viktor,-1,1.0,LABEL_FILLER outlier bucket
+valasztas-2026-jd-vance-amerikai-alelnok,0,1.0,Russia–Ukraine war and foreign policy
+valasztas-2026-kampany-orszagjaras-tisza-part-fide,-1,0.8333333333333334,LABEL_FILLER outlier bucket
+valasztas-2026-orszaggyulesi-valasztas,3,0.8333333333333334,Local elections and mayoral races
+valasztas-2026-tisza-part-hir-tv-kitiltas-eredmeny,-1,1.0,LABEL_FILLER outlier bucket
+valasztas-2026-ujraindulo-eros-erdekes-vagy-ismert,3,0.5,Local elections and mayoral races
+valasztas-ajanloivek-nemzeti-valasztasi-iroda-fide,-1,0.75,LABEL_FILLER outlier bucket
+valasztas-delutani-reszveteli-arany,3,1.0,Local elections and mayoral races
+valasztas-elso-nap-29-ezer-ervenyes-szavazasi-irat,3,1.0,Local elections and mayoral races
+valasztas-kulcsar-edina-modell-fejlodes,-1,1.0,LABEL_FILLER outlier bucket
+valasztas-szentkiralyi-alexandra-mentsuk-meg-hazan,-1,1.0,LABEL_FILLER outlier bucket
+valasztas-szuverenitasvedelmi-hivatal-elemzes-rend,-1,1.0,LABEL_FILLER outlier bucket
+vance-budapest-baloldal,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+vance-latogatas-hozadeka-fidesz-valasztas,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+vantsa-botond-fideszes-kepviselo-kitakaras-nelkul-,2,1.0,Tisza Party machinery (DPK / digital-citizen circles)
+varga-judit-is-megszolalt-szily-nora-magyar-peterr,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+varosi-civil-alap-fideszhez-kotheto-alapitvanyok-t,-1,1.0,LABEL_FILLER outlier bucket
+vasarosnameny-lazar-janos-lazarinfo-fidesz-kampany,-1,0.3333333333333333,LABEL_FILLER outlier bucket
+vedett-ar-szalai-piroska-hir-tv-magyar-csaladok,4,1.0,Public spending — Budapest budget
+vedett-uzemanyagarak-megtakaritas,4,0.8,Public spending — Budapest budget
+vendegmunkasok-benes-dekretumok-magyar-peter-tisza,-1,0.5,LABEL_FILLER outlier bucket
+venezuela-donald-trump-iranyitas-delcy-rodrigez-de,13,1.0,US politics — Trump / Venezuela
+venezuela-koolaj-energia-donald-trump-orban-viktor,-1,1.0,LABEL_FILLER outlier bucket
+venezuela-tobb-bebortonzott-ellenzekit-aktivistat-,13,1.0,US politics — Trump / Venezuela
+vercukorszint-termeszetes-csokkentese-tippek,11,1.0,LABEL_FILLER medical product placements
+verseny-magyar-diakok-nemzetkozi-siker,-1,1.0,LABEL_FILLER outlier bucket
+vezeto-a-vilag-langokban-butyok-orban-viktor,-1,0.5,LABEL_FILLER outlier bucket
+vicc-szekely-nevetes-valogatas,1,1.0,LABEL_FILLER greetings / openings
+viii-kerulet-idokozi-valasztas,3,0.6666666666666666,Local elections and mayoral races
+vilaghiru-filmrendezo-kusturica-allt-ki-orban-vikt,0,1.0,Russia–Ukraine war and foreign policy
+vilagos-uzenet-bekere-van-szukseg-nem-haborura,8,1.0,European Union — EP / NATO
+virus-vas-varmegye-rotavirus-betegseg,11,1.0,LABEL_FILLER medical product placements
+vitanyi-istvan-kampany-berettyoujfalu-disznotor,-1,1.0,LABEL_FILLER outlier bucket
+vitezy-david-magyar-peter-tutto-kata-fopolgarmeste,-1,1.0,LABEL_FILLER outlier bucket
+vlagyimir-putyin-orban-viktor-donald-trump-ujev,0,0.5,Russia–Ukraine war and foreign policy
+vogel-evelin-magyar-peter-kamera-video,2,0.75,Tisza Party machinery (DPK / digital-citizen circles)
+voith-agi-bodrogi-adam-emlek,-1,1.0,LABEL_FILLER outlier bucket
+voith-agi-bodrogi-gyula,14,1.0,LABEL_FILLER entertainment / celebrity
+voith-agi-bodrogi-gyula-temetes,14,0.5,LABEL_FILLER entertainment / celebrity
+voith-agi-szineszno-gyasz-video,14,1.0,LABEL_FILLER entertainment / celebrity
+volodimir-zelenszkij-ukran-elnok-kormanyatalakitas,0,1.0,Russia–Ukraine war and foreign policy
+vucic-akkor-is-buszke-lesz-az-orbannal-kotott-bara,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+willi-orban-gol-golpassz-nemet-kupa,-1,0.5,LABEL_FILLER outlier bucket
+zambo-jimmy-halal-temetes-evfordulo,14,0.5,LABEL_FILLER entertainment / celebrity
+zavecz-kozvelemeny-kutatas-preferencia-tisza-oktob,0,0.5,Russia–Ukraine war and foreign policy
+zavecz-kozvelemeny-kutatas-tisza-part-fidesz-50-38,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+zelenszkij-interju-politico-konfliktus-orbannal-90,-1,0.6666666666666666,LABEL_FILLER outlier bucket
+zelenszkij-orban-viktor-baratsag-koolajvezetek-zsa,0,0.5,Russia–Ukraine war and foreign policy
+zelenszkij-szakerto-gazvezetekek-vilagon-megtamad,0,0.6666666666666666,Russia–Ukraine war and foreign policy
+zelenszkij-valasztas-magyar-peter-haboru-penz-elem,-1,1.0,LABEL_FILLER outlier bucket
+ziobro-magyar-peter-facebook-poszt,-1,1.0,LABEL_FILLER outlier bucket
+zsiday-viktor-2026-musor-legfontosabb-allitasok-ga,-1,0.8333333333333334,LABEL_FILLER outlier bucket
